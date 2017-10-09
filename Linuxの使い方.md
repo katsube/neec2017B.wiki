@@ -29,7 +29,7 @@
 * `Windowsキー＋スペースバー`で日本語入力と直接入力の切替ができる。
 
 ### Terminalでのコピーやペースト
-* `Ctrl+C`などが特別な意味を持つため、Terminalでは `Shift+Ctrl+c` とShiftキーを追加する必要がある。  
+* `Ctrl+C`などが特別な意味を持つため、Terminalでは `Shift+Ctrl+c` とShiftキーを追加する必要がある。同様にカットは`Shift+Ctrl+x`、ペーストは`Shift+Ctrl+p`  
 ![コピペ](/katsube/neec2017B/wiki/image/usage_key_copy.png)
-* 同様にカットは`Shift+Ctrl+x`、ペーストは`Shift+Ctrl+p`
-* Terminal以外のアプリケーションでは原則、通常通り`Ctrl+C`が使用できる
+* マウスを右クリックした際のメニュー(コンテキストメニュー)で選択しても同様の効果が得られる
+* Terminal以外のアプリケーションでは原則`Ctrl+C`が使用できる
