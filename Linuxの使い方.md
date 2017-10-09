@@ -17,4 +17,4 @@
 ![サスペンド](/katsube/neec2017B/wiki/image/usage_login3.png)
 1. 「仮想マシンの状態を保存」にチェックし「OK」ボタンをクリック  
 ![サスペンド](/katsube/neec2017B/wiki/image/usage_login4.png)
-1. VMが終了する。次回の起動は通常通り「CentOS7-neec」をダブルクリックすれば良い。
+1. しばらく待つとVMが終了する。次回の起動は通常通り「CentOS7-neec」をダブルクリックすれば良い。
