@@ -14,6 +14,7 @@
     1. [移動](#ファイルを移動)
     1. [削除](#ファイルを削除)
     1. [パーミション](#パーミション)
+    1. [所有者](#所有者)
 1. [ディレクトリ](#ディレクトリ)
     1. [カレントディレクトリを表示](#カレントディレクトリを表示)
     1. [カレントディレクトリを移動](#カレントディレクトリを移動)
@@ -149,6 +150,18 @@ mvは名称変更だけではなくパスを記述すると、その場所へ移
 
 [neec@localhost ~]$ ls -l foo.txt
 -rwxr-xr-x 1 neec neec 53 10月 10 02:24 foo.txt
+```
+
+### 所有者
+```bash
+[neec@localhost ~]$ ls -l foo.txt
+-rwxr-xr-x 1 neec neec 53 10月 10 02:24 foo.txt
+
+[neec@localhost ~]$ sudo chown root:root foo.txt 
+[sudo] password for neec: 
+
+[neec@localhost ~]$ ls -l foo.txt 
+-rwxr-xr-x 1 root root 53 10月 10 02:24 foo.txt
 ```
 
 ## ディレクトリ
