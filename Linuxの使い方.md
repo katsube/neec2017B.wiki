@@ -10,8 +10,16 @@
 
 ## 開始と終了
 ### ログイン
-1. 起動後ユーザー選択画面で「neec」を選び、パスワード「**hachiouji2017**」を入力  
+#### 一般ユーザー(neec)
+1. 起動後のユーザー選択画面で「neec」を選び、パスワード「**hachiouji2017**」を入力  
 ![ログイン](/katsube/neec2017B/wiki/image/usage_login1.png)
+
+#### スーパーユーザー(root)
+1. 起動後のユーザー選択画面で「アカウントが見つかりませんか？」をクリック  
+![ログイン](/katsube/neec2017B/wiki/image/usage_login10.png)
+1. ユーザー名に「root」、パスワード「neec2017」を入力しサインインをクリック  
+![ログイン](/katsube/neec2017B/wiki/image/usage_login11.png)  
+![ログイン](/katsube/neec2017B/wiki/image/usage_login12.png)
 
 ### 終了
 1. CentOS自体を終了したい場合は、CentOSのメニューから「システム」→「シャットダウン」を選択する  
