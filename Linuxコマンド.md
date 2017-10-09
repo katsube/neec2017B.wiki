@@ -17,6 +17,9 @@
 1. [検索](#検索)
     1. [ファイルの場所を検索](#ファイルの場所を検索)
     1. [ファイルの中身を検索](#ファイルの中身を検索)
+    1. [コマンドの場所を検索](#コマンドの場所を検索)
+1. [圧縮・解凍](#圧縮・解凍)
+
 
 ## ファイル
 ### ファイル一覧を表示
@@ -127,7 +130,6 @@ memo.txtの中身をphpという文字列で検索
 	/etc/opt/remi/php71/php.ini
 	/etc/opt/remi/php71/php.d
 ```
-
 以下のように`-R`オプションとディレクトリを指定すると、その配下のファイルを全て検索する。
 ```bash
 [neec@localhost ~]$ grep -R php /etc/opt/remi
@@ -135,5 +137,10 @@ memo.txtの中身をphpという文字列で検索
 (中略)
 /etc/opt/remi/php71/php.ini:; For more information about mcrypt settings see http://php.net/mcrypt-module-open
 ```
-
 grepは負荷が高まるコマンドの一つなので実際のサーバで実行させる際には十分に気をつける。
+
+### コマンドの場所を検索
+```bash
+[neec@localhost ~]$ which php
+/usr/bin/php
+```
