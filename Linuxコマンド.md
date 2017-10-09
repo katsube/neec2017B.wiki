@@ -64,6 +64,22 @@ access_log  access_log-20161016  error_log  error_log-20161016
 ```
 `sudo`を先頭につけるとそのコマンドのみrootとして実行ができる。パスワードはrootのものではなく自分自身のパスワードを入力する。
 
+### 実行中のプロセスを表示
+```bash
+[neec@localhost ~]$ ps aux
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         3  0.0  0.0      0     0 ?        S    00:09   0:03 [ksoftirqd/0]
+root         7  0.0  0.0      0     0 ?        S    00:09   0:00 [migration/0]
+(中略)
+root      1406  0.0  0.3  83044  3192 ?        Ss   00:10   0:00 /usr/sbin/sshd -D
+root      1433  0.0  0.1 126332  1600 ?        Ss   00:10   0:00 /usr/sbin/crond -n
+mysql     1540  0.0 18.0 1119200 183400 ?      Sl   00:10   0:08 /usr/sbin/mysqld --daemonize --pid-file=/var/run/mys
+(中略)
+neec      6819  0.0  1.2 528016 12912 ?        Ssl  01:17   0:00 mate-session
+root      9453  0.0  0.3 137952  3492 ?        Ss   02:49   0:00 /usr/libexec/fprintd
+neec      9467  0.0  0.1 151032  1828 pts/0    R+   02:49   0:00 ps aux
+```
+
 ### 実行中のプロセスをリアルタイムに表示
 ```bash
 [neec@localhost ~]$ top
