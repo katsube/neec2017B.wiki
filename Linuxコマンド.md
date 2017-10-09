@@ -14,6 +14,7 @@
     1. [ディレクトリを削除](#ディレクトリを削除)
     1. [ディレクトリの名称を変更](#ディレクトリの名称を変更)
     1. [ディレクトリを移動](#ディレクトリを移動)
+1. [検索](#検索)
 
 ## ファイル
 ### ファイル一覧を表示
@@ -109,4 +110,28 @@ mvは名称変更だけではなくパスを記述すると、その場所へ移
 foobar1
 ```
 
+## 検索
+### ファイルの場所を検索
+```bash
+[neec@localhost ~]$ find ~/ -name memo.txt
+/home/neec/Desktop/memo.txt
+```
 
+### ファイルの中身を検索
+memo.txtの中身をphpという文字列で検索
+```bash
+[neec@localhost ~]$ grep php memo.txt 
+	http://php.net/manual/ja/
+	/etc/opt/remi/php71/php.ini
+	/etc/opt/remi/php71/php.d
+```
+
+以下のように`-R`オプションとディレクトリを指定すると、その配下のファイルを全て検索する。
+```bash
+[neec@localhost ~]$ grep -R php /etc/opt/remi
+/etc/opt/remi/php71/php.ini:; About php.ini   ;
+(中略)
+/etc/opt/remi/php71/php.ini:; For more information about mcrypt settings see http://php.net/mcrypt-module-open
+```
+
+grepは負荷が高まるコマンドの一つなので実際のサーバで実行させる際には十分に気をつける。
