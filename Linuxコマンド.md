@@ -71,7 +71,7 @@ access_log  access_log-20161016  error_log  error_log-20161016
 
 * `Shift+p`でCPU使用率の多いプロセス順に表示
 * `Shift+m`でメモリ使用率の多いプロセス順に表示
-* 'q'キーで終了する
+* `q`キーで終了する
 
 ## ファイル
 ### ファイル一覧を表示
