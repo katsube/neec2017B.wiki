@@ -1,6 +1,11 @@
 ## 目次
 1. [ファイル](#ファイル)
     1. [ファイル一覧を表示](#ファイル一覧を表示)
+    1. [ファイルの内容を表示](#ファイルの内容を表示)
+    1. [ファイルをコピー](#ファイルをコピー)
+    1. [ファイル名を変更](#ファイル名を変更)
+    1. [ファイルを移動](#ファイルを移動)
+    1. [ファイルを削除](#ファイルを削除)
 1. [ディレクトリ](#ディレクトリ)
     1. [カレントディレクトリを表示](#カレントディレクトリを表示)
     1. [カレントディレクトリを移動](#カレントディレクトリを移動)
@@ -26,6 +31,34 @@ drwxr-xr-x. 2 neec neec  6 10月  1  2016 Pictures
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Public
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Templates
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Videos
+```
+
+### ファイルの内容を表示
+```bash
+[neec@localhost ~]$ cat /etc/hosts
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
+### ファイルをコピー
+```bash
+[neec@localhost ~]$ cp foo1.txt foo2.txt
+```
+
+### ファイル名を変更
+```bash
+[neec@localhost ~]$ mv foo.txt bar.txt
+```
+
+### ファイルを移動
+mvは名称変更だけではなくパスを記述すると、その場所へ移動させることもできる。
+```bash
+[neec@localhost ~]$ mv foo.txt /tmp/
+```
+
+### ファイルを削除
+```bash
+[neec@localhost ~]$ rm foo.txt
 ```
 
 ## ディレクトリ
