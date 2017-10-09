@@ -1,7 +1,6 @@
 ## 目次
 1. [ファイル](#ファイル)
     1. [一覧を表示](#ファイル一覧を表示)
-    1. [内容を表示](#ファイルの内容を表示)
     1. [コピー](#ファイルをコピー)
     1. [名称変更](#ファイル名を変更)
     1. [移動](#ファイルを移動)
@@ -18,6 +17,10 @@
     1. [ファイルの場所を検索](#ファイルの場所を検索)
     1. [ファイルの中身を検索](#ファイルの中身を検索)
     1. [コマンドの場所を検索](#コマンドの場所を検索)
+1. [文字列処理](#文字列処理)
+    1. [ファイルの内容を表示](#ファイルの内容を表示)
+    1. [ファイルの先頭を取り出す](#ファイルの先頭を取り出す)
+    1. [ファイルの終端を取り出す](#ファイルの終端を取り出す)
 1. [時間](#時間)
     1. [現在の時間を表示](#現在の時間を表示)
     1. [カレンダーを表示](#カレンダーを表示)
@@ -40,13 +43,6 @@ drwxr-xr-x. 2 neec neec  6 10月  1  2016 Pictures
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Public
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Templates
 drwxr-xr-x. 2 neec neec  6 10月  1  2016 Videos
-```
-
-### ファイルの内容を表示
-```bash
-[neec@localhost ~]$ cat /etc/hosts
-127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 ```
 
 ### ファイルをコピー
@@ -146,6 +142,35 @@ grepは負荷が高まるコマンドの一つなので実際のサーバで実�
 ```bash
 [neec@localhost ~]$ which php
 /usr/bin/php
+```
+
+## 文字列処理
+### ファイルの内容を表示
+```bash
+[neec@localhost ~]$ cat /etc/hosts
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
+### ファイルの先頭を取り出す
+オプションで取り出す行数を指定できる。未指定の場合は10行。
+```bash
+[neec@localhost Desktop]$ head -5 memo.txt
+■モバイルプログラミング2/モバイルプログラミング実習2
+
+------------------------
+◯資料
+------------------------
+```
+
+### ファイルの終端を取り出す
+オプションで取り出す行数を指定できる。未指定の場合は10行。
+```bash
+[neec@localhost Desktop]$ tail -5 memo.txt
+
+	sudo systemctl set-default graphical.target
+・CUIログインに切り替え(RunLevel3)
+	sudo systemctl set-default multi-user.target
 ```
 
 ## 時間
