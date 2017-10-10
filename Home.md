@@ -30,7 +30,8 @@
     * [MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 1. PHP
     * [php.net](http://php.net/manual/ja/)
-
+1. MySQL
+    * [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/)
 
 ## スライド・配布物
 |回| 日付  | スライド | 配布物 | 午前内容 | 午後内容 |
