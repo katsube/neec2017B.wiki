@@ -1,6 +1,7 @@
 ## 目次
 1. [起動方法](#起動方法)
     1. [起動状況を確認する](#起動状況を確認する)
+    1. [起動する](#起動する)
 1. [ブラウザからWebサーバへアクセス](#ブラウザからwebサーバへアクセス)
     1. [ファイルの設置](#ファイルの設置)
     1. [ブラウザの起動](#ブラウザの起動)
@@ -89,5 +90,21 @@ CentOS上でブラウザ(FireFox)を起動する。デスクトップ上にあ�
 * `/var/www/html/`をドキュメントルートと呼ぶ
 
 ## WindowsからLinux上のApacheへアクセス
+### 準備
+1. `ip a`コマンドを実行し、`enp0s8`のIPアドレスをメモする。以下の例なら`192.168.56.101`
+```bash
+[neec@localhost ~]$ ip a
+(中略)
+3: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
+    link/ether 08:00:27:e0:26:c6 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.56.101/24 brd 192.168.56.255 scope global dynamic enp0s8
+       valid_lft 893sec preferred_lft 893sec
+    inet6 fe80::a00:27ff:fee0:26c6/64 scope link 
+       valid_lft forever preferred_lft forever
+```
+1. VMを終了(シャットダウン)する  
+![終了](/katsube/neec2017B/wiki/image/usage_login2.png)
+* サスペンドではなく必ず終了すること。
+1. 
 
 
