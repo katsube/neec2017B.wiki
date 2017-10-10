@@ -20,6 +20,13 @@
     * [[Linuxコマンド]]
 1. [[Apacheの使い方]]
 
+## ドキュメント
+1. HTML
+    1. [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html) ※非公式
+1. PHP
+    1. [php.net](http://php.net/manual/ja/)
+
+
 ## スライド・配布物
 |回| 日付  | スライド | 配布物 | 午前内容 | 午後内容 |
 |:---:| ---- | :------: |:----:| -------- | ------ |
