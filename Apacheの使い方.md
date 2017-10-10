@@ -21,12 +21,12 @@
 Activeの項目が`inactive (dead)`となっている場合は起動していない。
 
 ### 起動する
-実行しても特に結果は表示されない。何らかの問題が発生した場合にのみメッセージが表示される。
+以下のコマンドを実行しても特に結果は表示されない。何らかの問題が発生した場合にのみメッセージが表示される。
 ```bash
 [neec@localhost ~]$ sudo systemctl start httpd.service
 ```
 
-実際に起動したか先ほどのコマンドを実行して確認する。Activeの項目が`active (running)`となっており無事起動できた。
+念のため起動したか先ほどのコマンドを実行して確認する。Activeの項目が`active (running)`となっており無事起動できた。
 ```bash
 [neec@localhost ~]$ sudo systemctl status httpd.service
 ● httpd.service - The Apache HTTP Server
@@ -45,7 +45,7 @@ Activeの項目が`inactive (dead)`となっている場合は起動していな
            └─10186 /usr/sbin/httpd -DFOREGROUND
 ```
 
-psコマンドを使用しプロセスが存在するかでも起動状況を確認できる。
+`ps`コマンドを使用しプロセスが存在するかでも起動状況を確認できる。`top`コマンドを使用しても良い。
 ```bash
 [neec@localhost ~]$ ps aux | grep httpd
 root     10129  0.2  1.5 384036 15684 ?        Ss   20:14   0:00 /usr/sbin/httpd -DFOREGROUND
@@ -57,11 +57,17 @@ apache   10186  0.0  0.8 386120  9040 ?        S    20:14   0:00 /usr/sbin/httpd
 neec     10273  0.0  0.0 112664   980 pts/0    R+   20:18   0:00 grep --color=auto httpd
 ```
 
-
 ## ブラウザからWebサーバへアクセス
 ### ファイルの設置
+ブラウザ経由でアクセスさせたいファイルは `/var/www/html` の下に設置する。  
+![ドキュメントルート](/katsube/neec2017B/wiki/image/apache_docroot1.png)
+
+* ここでは `index.html` という名前のファイルを設置
+* /var/www/htmlの下にディレクトリ(フォルダ)を作成しても良い
 
 ### ブラウザの起動
+CentOS上でブラウザ(FireFox)を起動する。デスクトップ上にあるアイコンをクリックする。  
+![ドキュメントルート](/katsube/neec2017B/wiki/image/apache_docroot2.png)
 
 ### ブラウザからサーバへアクセス
 
