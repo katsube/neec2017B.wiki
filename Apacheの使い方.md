@@ -7,6 +7,8 @@
     1. [ブラウザの起動](#ブラウザの起動)
     1. [ブラウザからサーバへアクセス](#ブラウザからサーバへアクセス)
 1. [WindowsからLinux上のApacheへアクセス](#windowsからlinux上のapacheへアクセス)
+    1. [準備](#準備)
+    1. [アクセス](#アクセス)
 
 ## 起動方法
 ### 起動状況を確認する
@@ -115,4 +117,11 @@ CentOS上でブラウザ(FireFox)を起動する。デスクトップ上にあ�
     * ゲストIP `(先ほどメモしたIPアドレス)`
     * ゲストポート `80`  
 ![ポートフォワーディング](/katsube/neec2017B/wiki/image/apache_portfor2.png)
+1. 「OK」ボタンをクリックしウィンドウを閉じる
+
+### アクセス
+1. VM(CentOS7-neec)を起動、Apacheを立ち上げるところまで行う
+1. Windows側のブラウザを起動し、`http://127.0.0.1:8080/index.html` へアクセスする  
+![ポートフォワーディング](/katsube/neec2017B/wiki/image/apache_portfor3.png)
+1. CentOS内と同じ物が表示されれば成功
 
