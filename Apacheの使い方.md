@@ -62,15 +62,31 @@ neec     10273  0.0  0.0 112664   980 pts/0    R+   20:18   0:00 grep --color=au
 ブラウザ経由でアクセスさせたいファイルは `/var/www/html` の下に設置する。  
 ![ドキュメントルート](/katsube/neec2017B/wiki/image/apache_docroot1.png)
 
-* ここでは `index.html` という名前のファイルを設置
 * /var/www/htmlの下にディレクトリ(フォルダ)を作成しても良い
+* ここでは `index.html` という名前のファイルを設置。内容は何でも良いが以下のようにした。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello</title>
+</head>
+<body>
+  <h1>Hello Apache</h1>
+</body>
+</html>
+```
 
 ### ブラウザの起動
 CentOS上でブラウザ(FireFox)を起動する。デスクトップ上にあるアイコンをクリックする。  
 ![ドキュメントルート](/katsube/neec2017B/wiki/image/apache_docroot2.png)
 
 ### ブラウザからサーバへアクセス
+ブラウザのURL入力欄に `http://localhost/index.html` と入力しEnterキーを押す。  
+![ドキュメントルート](/katsube/neec2017B/wiki/image/apache_docroot3.png)
 
+* `/var/www/html/index.html`を編集し、ブラウザを再読込し内容が変化するか確認する。
+* `/var/www/html/`をドキュメントルートと呼ぶ
 
 ## WindowsからLinux上のApacheへアクセス
 
