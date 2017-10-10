@@ -22,7 +22,7 @@
 
 ## ドキュメント
 1. HTML
-    * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html) ※非公式
+    * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html)
 1. PHP
     * [php.net](http://php.net/manual/ja/)
 
