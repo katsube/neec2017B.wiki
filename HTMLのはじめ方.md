@@ -9,6 +9,7 @@
 1. [ハイパーリンク](#ハイパーリンク)
 1. [リスト](#リスト)
 1. [テーブル](#テーブル)
+1. [フォーム](#フォーム)
 
 ## HelloWorld
 ```html
@@ -260,3 +261,46 @@ HTML5から「セクション」という考え方が登場しました。p要�
 </body>
 </html>
 ```
+
+## フォーム
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+
+<form action="foo.php">
+  <!-- テキストボックス -->
+  <input type="text" name="hoge1">
+
+  <!-- セレクトボックス -->
+  <select name="hoge2">
+    <option value="1">北海道</option>
+    <option value="2">青森県</option>
+    <option value="3">秋田県</option>
+  </select>
+
+  <!-- チェックボックス -->
+  <input type="checkbox" name="fruits" value="apple">りんご
+  <input type="checkbox" name="fruits" value="banana">バナナ
+  <input type="checkbox" name="fruits" value="pineapple">パイナップル
+
+  <!-- ラジオボタン -->  
+  <input type="radio" name="sex" value="male">男性
+  <input type="radio" name="sex" value="female">女性
+  <input type="radio" name="sex" value="etc">その他
+
+  <!-- ボタン -->
+  <input type="submit" value="送信">
+  <input type="reset" value="リセット">
+
+  <button>送信</button>
+</form>
+
+</body>
+</html>
+```
+
