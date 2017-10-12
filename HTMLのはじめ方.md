@@ -4,6 +4,7 @@
     1. [タイトル](#タイトル)
     1. [段落](#段落)
 1. [リスト](#リスト)
+1. [テーブル](#テーブル)
 
 ## HelloWorld
 ```html
@@ -108,6 +109,41 @@ h1〜h6要素は文章中のタイトルを表す。フォントサイズを指�
     </li>
     <li>パイナップル</li>
   </ul>
+
+</body>
+</html>
+```
+
+## テーブル
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+
+  <table>
+  <tr>
+    <th>No</th>
+    <th>名前</th>
+    <th>HP</th>
+    <th>AT</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>スライム</td>
+    <td>10</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>ドラキー</td>
+    <td>18</td>
+    <td>6</td>
+  </tr>
+  </table>
 
 </body>
 </html>
