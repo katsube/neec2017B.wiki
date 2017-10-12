@@ -5,6 +5,8 @@
     1. [段落](#段落)
     1. [セクション](#セクション)
 1. [テキストの意味付け](#テキストの意味付け)
+1. [ハイパーリンク](#ハイパーリンク)
+1. [画像](#画像)
 1. [リスト](#リスト)
 1. [テーブル](#テーブル)
 
@@ -102,9 +104,8 @@ HTML5から「セクション」という考え方が登場しました。p要�
 </body>
 </html>
 ```
-
-* h1タグは以前は文章中に1回しか登場しないものでしたが、HTML5ではセクション毎に使用することができます。
-* セクションにはsection要素の他に以下のようなタグもあります。
+* h1タグは以前は文章中に1度登場するのみでしたが、HTML5ではセクション毎に使用できます。
+* セクションにはsection要素の他に以下のタグもあります。
     * article (記事内容)
     * aside (捕捉)
     * nav (ナビゲーション)
@@ -129,7 +130,41 @@ HTML5から「セクション」という考え方が登場しました。p要�
     <li>code プログラムのソースコード <code>printf("HelloWorld");</code></li>
     <li>time 時間 <time>20:00</time></li>
     <li>abbr 略語 <abbr title="DragonQuest">DQ</abbr> </li>
+  </ul>
 
+</body>
+</html>
+```
+
+## 画像
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <img src="icon.png">
+</body>
+</html>
+```
+
+
+## ハイパーリンク
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <!-- リンク -->
+  <a href="http://www.google.com">Google</a>
+
+  <!-- 画像にリンクを貼る -->
+  <a href="http://www.google.com"><img src="icon.png"></a>
 </body>
 </html>
 ```
