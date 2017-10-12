@@ -86,3 +86,28 @@ h1〜h6要素は文章中のタイトルを表す。フォントサイズを指�
 </body>
 </html>
 ```
+
+以下のように入れ子にすることもできます。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+
+  <ul>
+    <li>りんご</li>
+    <li>
+      <ul>
+        <li>ぶどう(種なし)</li>
+        <li>ぶどう(種あり)</li>
+        <li>マスカット</li>
+    </li>
+    <li>パイナップル</li>
+  </ul>
+
+</body>
+</html>
+```
