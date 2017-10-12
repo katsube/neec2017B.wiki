@@ -4,7 +4,7 @@
     1. [タイトル](#タイトル)
     1. [段落](#段落)
     1. [セクション](#セクション)
-1. [文字装飾](#文字装飾)
+1. [テキストの意味付け](#テキストの意味付け)
 1. [リスト](#リスト)
 1. [テーブル](#テーブル)
 
@@ -110,6 +110,29 @@ HTML5から「セクション」という考え方が登場しました。p要�
     * nav (ナビゲーション)
     * header (ヘッダー)
     * footer (フッター)
+
+## テキストの意味付け
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+
+  <ul>
+    <li>strong <strong>重要な箇所を強調する</strong></li>
+    <li>small <small>注釈など目立たせない箇所</small></li>
+    <li>sup 下付き文字 <var>x<sub>1</sub></var>, <var>y<sub>1</sub></var></li>
+    <li>sup 上付き文字 <var>E</var>=<var>m</var><var>c</var><sup>2</sup></li>
+    <li>code プログラムのソースコード <code>printf("HelloWorld");</code></li>
+    <li>time 時間 <time>20:00</time></li>
+    <li>abbr 略語 <abbr title="DragonQuest">DQ</abbr> </li>
+
+</body>
+</html>
+```
 
 ## リスト
 ```html
