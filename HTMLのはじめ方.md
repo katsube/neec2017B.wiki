@@ -272,7 +272,7 @@ HTML5から「セクション」という考え方が登場しました。p要�
 </head>
 <body>
 
-<form action="foo.php">
+<form action="foo.php" method="GET">
   <!-- テキストボックス -->
   <input type="text" name="hoge1">
 
