@@ -22,7 +22,7 @@
 ### 歴史
 | Version |   年月     | 概要 |
 | ------- | --------- | ---- |
-| 1.0     | 1993年06月 | [仕様](https://www.w3.org/MarkUp/draft-ietf-iiir-html-01.txt) |
+| 1.0     | 1993年06月 | [仕様](https://www.w3.org/MarkUp/draft-ietf-iiir-html-01.txt) IETF(RFCの策定を行っている団体)により最初の版が公開される |
 | 2.0     | 1995年11月 | [仕様](https://tools.ietf.org/html/rfc1866) この版からW3Cによる管理に移行。 |
 | 3.2     | 1997年1月14日 | [仕様](https://www.w3.org/TR/REC-html32.html) 3.0は正式版が公開されず破棄されている |
 | 4.0     | 1997年12月18日 | [仕様](https://www.w3.org/TR/REC-html40-971218/) CSSが採用され、これまでとは大きく変わる |
