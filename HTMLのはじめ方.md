@@ -3,6 +3,7 @@
     1. [歴史](#歴史)
     1. [様々なHTML](#様々なhtml)
     1. [教材](#教材)
+1. [コーディング上の要点](#コーディング上の要点)
 1. [HelloWorld](#helloworld)
 1. [タイトルと段落](#タイトルと段落)
     1. [タイトル](#タイトル)
@@ -53,6 +54,23 @@
 
 ### 教材
 * Wikipedia [NintendoSwitch](https://ja.wikipedia.org/wiki/Nintendo_Switch)
+
+## コーディング上の要点
+1. 「要素」と「属性」について理解する　※授業で説明
+1. シンタックス
+    * HTMLタグはすべて半角文字
+    * 大文字、小文字は問われないがどちらかに統一しておくのが望ましい
+    * 文字コードは特別な事情がない限りUTF-8、BOMは無しにしておくとトラブルが少ない
+    * 以下のようなネストをしない  
+      <code>&lt;div&gt; &lt;span&gt; &lt;/div&gt; &lt;/span&gt;</code>  
+      正しくは以下  
+      <code>&lt;div&gt; &lt;span&gt; &lt;/span&gt; &lt;/div&gt;</code>  
+      <code>&lt;div&gt; &lt;/div&gt; &lt;span&gt; &lt;/span&gt;</code>
+    * HTMLは多少記述ミスをしても「エラー」にはならない。表示が崩れるなど意図した挙動にならないだけで、何らかの表示がブラウザの解釈によって行われる
+1. ホワイトキャラクター
+    * 改行や半角スペース、タブなどの不可視文字は原則無視される
+
+
 
 
 ## HelloWorld
