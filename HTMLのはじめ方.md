@@ -56,11 +56,16 @@
 * Wikipedia [NintendoSwitch](https://ja.wikipedia.org/wiki/Nintendo_Switch)
 
 ## コーディング上の要点
-1. 「要素」と「属性」について理解する　※授業で説明
+1. 授業中に説明するもの
+    * 「要素」と「属性」
+    * 「開始タグ」と「終了タグ」
+    * html, head, bodyの役割
+    * DOCTYPE宣言
+    * 文字コードの指定
 1. シンタックス
     * HTMLタグはすべて半角文字
     * 大文字、小文字は問われないがどちらかに統一しておくのが望ましい
-    * 文字コードは特別な事情がない限りUTF-8、BOMは無しにしておくとトラブルが少ない
+    * 文字コードは特別な事情がない限り**UTF-8**、**BOM無し**にしておくとトラブルが少ない
     * 以下のようなネストをしない  
       <code>&lt;div&gt; &lt;span&gt; &lt;/div&gt; &lt;/span&gt;</code>  
       正しくは以下  
