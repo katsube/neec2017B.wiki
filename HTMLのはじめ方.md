@@ -90,7 +90,7 @@
     | &quot; | &amp;quot; | &amp;#34; | &amp;#x0022; |
     | &#39; | - | &amp;#39; | &amp;#x0027; |
     | &amp; | &amp;amp; | &amp;#38; | &amp;#x0026; |
-    | &copy; | &amp;copy; | &amp;#169; | &amp;#xa9; |
+    | &copy; | &amp;copy; | &amp;#169; | &amp;#x00a9; |
     | 半角スペース | &amp;nbsp; | &amp;#160; | &amp;#x00A0; |
 
     * [W3Cによる文字参照一覧](https://www.w3.org/TR/html5/syntax.html#named-character-references)
