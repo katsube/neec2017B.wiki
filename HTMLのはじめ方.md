@@ -88,6 +88,7 @@
     | &lt; | &amp;lt; | &amp;#60; | &amp;#x003C; |
     | &gt; | &amp;gt; | &amp;#62; | &amp;#x003E; |
     | &quot; | &amp;quot; | &amp;#34; | &amp;#x0022; |
+    | &#39; | - | &amp;#39; | &amp;#x0027; |
     | &amp; | &amp;amp; | &amp;#38; | &amp;#x0026; |
     | &copy; | &amp;copy; | &amp;#169; | &amp;#xa9; |
     | 半角スペース | &amp;nbsp; | &amp;#160; | &amp;#x00A0; |
