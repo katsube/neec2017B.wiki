@@ -93,6 +93,8 @@
     | &copy; | &amp;copy; | &amp;#169; | &amp;#xa9; |
     | 半角スペース | &amp;nbsp; | &amp;#160; | &amp;#x00A0; |
 
+    * [W3Cによる文字参照一覧](https://www.w3.org/TR/html5/syntax.html#named-character-references)
+    * [ASCIIコード表](http://e-words.jp/p/r-ascii.html)を参照し、数値文字参照するのも手っ取り早い。
 
 1. ブラウザによる差異
     * 同じ記述方法であってもブラウザによって解釈が異なり、最終的な結果が変化する場合がある
