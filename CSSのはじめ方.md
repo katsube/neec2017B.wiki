@@ -1,6 +1,18 @@
 ## 目次
 1. [CSSの記述場所](#cssの記述場所)
 1. [idとclass](#idとclass)
+1. [プロパティ](#プロパティ)
+    1. [文字色](#文字色) - color
+    1. [フォントサイズ](#フォントサイズ) - font-size
+    1. [フォント種類](#フォント種類) - font-family
+    1. [幅](#幅) - width
+    1. [高さ](#高さ) - height
+    1. [境界線](#境界線) - border
+    1. [余白](#余白) - margin, padding
+    1. [配置方法](#配置方法) - positon, top, left
+    1. [背景色](#背景色) - background-color
+    1. [背景画像](#背景画像) - background-image, background-repeat
+    1. [カーソル](#カーソル) - cursor
 
 ## CSSの記述場所
 大きく3種類の記述方法があります。
@@ -115,3 +127,7 @@ h1{
 </body>
 </html>
 ```
+
+## プロパティ
+### 文字色
+
