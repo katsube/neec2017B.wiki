@@ -106,8 +106,10 @@ h1{
   <h1>フルーツ</h1>
   <h2>アップル</h2>
   <p class="description">りんごは冬の果物</p>
+
   <h2>オレンジ</h2>
   <p class="description">オレンジはビタミンCが豊富</p>
+
   <h2>パイナップル</h2>
   <p class="description">パイナップルは南国発祥の果物</p>
 </body>
