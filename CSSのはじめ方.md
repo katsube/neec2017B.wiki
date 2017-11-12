@@ -9,7 +9,7 @@
     1. [高さ](#高さ) - height
     1. [境界線](#境界線) - border
     1. [余白](#余白) - margin, padding
-    1. [配置方法](#配置方法) - positon, top, left
+    1. [配置方法](#配置方法) - positon, top, left, z-index
     1. [背景色](#背景色) - background-color
     1. [背景画像](#背景画像) - background-image, background-repeat
     1. [カーソル](#カーソル) - cursor
@@ -131,3 +131,13 @@ h1{
 ## プロパティ
 ### 文字色
 
+### フォントサイズ
+### フォント種類
+### 幅
+### 高さ
+### 境界線
+### 余白
+### 配置方法
+### 背景色
+### 背景画像
+### カーソル
