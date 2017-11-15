@@ -210,8 +210,55 @@ font-size: unset;
 ※[MDN](https://developer.mozilla.org/ja/docs/Web/CSS/font-size)より引用。
 
 
-
 ### フォント種類
+フォントはOSやユーザー環境によって何がインストールされているかまちまちであるため、以下はCSSで予め決められた「フォントセット」を指定する方法を示しています。例えば`monospace`は「等幅フォント」を意味しますが、実際に表示されるフォントはブラウザが自動的にマッチした物を選択してくれます。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .description-1{ font-family: serif; }      /* 明朝 */
+    .description-2{ font-family: sans-serif; } /* ゴシック */
+    .description-3{ font-family: monospace; }  /* 等幅フォント */
+    .description-4{ font-family: cursive; }    /* 筆記体・草書体 */
+    .description-5{ font-family: fantasy; }    /* 装飾的 */
+  </style>
+</head>
+<body>
+  <h1>フルーツ</h1>
+  <h2>アップル</h2>
+  <p class="description-1">りんごは冬の果物 / Apple is a winter fruit</p>
+  <p class="description-2">りんごは冬の果物 / Apple is a winter fruit</p>
+  <p class="description-3">りんごは冬の果物 / Apple is a winter fruit</p>
+  <p class="description-4">りんごは冬の果物 / Apple is a winter fruit</p>
+  <p class="description-5">りんごは冬の果物 / Apple is a winter fruit</p>
+</body>
+</html>
+```
+
+直接「フォント」を指定する方法もあります。複数のフォントを指定した場合、一番最初に見つかったフォントが適用されます。またどれも該当しない場合を考え最後に「フォントセット」を指定しておくのが良いでしょう。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .description{
+        font-family: "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <h1>フルーツ</h1>
+  <h2>アップル</h2>
+  <p class="description">りんごは冬の果物 / Apple is a winter fruit</p>
+</body>
+</html>
+```
+
 ### 幅
 ### 高さ
 ### 境界線
