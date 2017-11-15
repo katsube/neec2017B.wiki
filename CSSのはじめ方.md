@@ -238,7 +238,7 @@ font-size: unset;
 </html>
 ```
 
-直接「フォント」を指定する方法もあります。複数のフォントを指定した場合、一番最初に見つかったフォントが適用されます。またどれも該当しない場合を考え最後に「フォントセット」を指定しておくのが良いでしょう。
+直接フォントを指定する方法もあります。複数のフォントを指定した場合、一番最初に見つかったフォントが適用されます。どれにも該当しない場合を考え、最後に「フォントセット」を指定しておくのが良いでしょう。
 ```html
 <!DOCTYPE html>
 <html>
@@ -260,7 +260,60 @@ font-size: unset;
 ```
 
 ### 幅
+widthプロパティを用いることで、指定した要素の横幅を指定することができる。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box{
+        border: 1px solid gray; /* わかりやすいように境界線を引く */
+        margin: 10px;           /* 周りに余白をつける */
+        padding: 10px;          /* 内部に余白をつける */
+    }
+
+    #box-1{ width: 300px; }
+    #box-2{ width: 500px; }
+  </style>
+</head>
+<body>
+    <div id="box-1" class="box"></div>
+    <div id="box-2" class="box"></div>
+</body>
+</html>
+```
+
 ### 高さ
+heightプロパティを用いることで、指定した要素の高さを指定することができる。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box{
+        border: 1px solid gray; /* わかりやすいように境界線を引く */
+        margin: 10px;           /* 周りに余白をつける */
+        padding: 10px;          /* 内部に余白をつける */
+    }
+
+    #box-1{ height: 50px; }
+    #box-2{ height: 100px; }
+  </style>
+</head>
+<body>
+    <div id="box-1" class="box"></div>
+    <div id="box-2" class="box"></div>
+</body>
+</html>
+```
+
+
 ### 境界線
 ### 余白
 ### 配置方法
