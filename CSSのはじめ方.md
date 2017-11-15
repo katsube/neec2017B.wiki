@@ -403,8 +403,44 @@ paddingプロパティを使用すると指定した要素の内部に、margin�
 ※marginも同様
 
 ### 配置方法
+`postion`プロパティを使用すると、`top`,`left`プロパティを用いて指定した要素が表示される座標をコントロールすることができる。画面の左上を0とし`top`で上から何px下にずらすか、`left`で何px右にずらすかを指定する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    body{
+        margin: 0px;
+        padding: 0px;
+    }
 
+    #box{
+        position: absolute;
+        top: 30px;
+        left: 50px;
 
+        border: 1px solid red;  /* わかりやすいように境界線を引く */
+        width: 100px;
+        height: 100px;
+    }
+  </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>
+```
+
+`positon`の値には次の物がある。
+
+|  値  | 内容 |
+| :----: | ------- |
+| static | 初期値。top, leftは使用できない |
+| absolute | ウィンドウの左上を基準とし、絶対位置で指定（親要素のpositonにstatic以外の値が指定されている場合は親要素の左上を基準とする） |
+| relative | 現在の表示位置を基準とし、相対位置で指定 |
+| fixed | abosluteと指定方法は同じだが、スクロールしても位置が固定される |
 
 ### 背景色
 
