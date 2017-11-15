@@ -351,6 +351,49 @@ solide(細い線)の部分は以下の指定にすることができる。
 
 
 ### 余白
+paddingプロパティを使用すると指定した要素の内部に、marginプロパティを使用すると指定した要素の外側に余白を設けることができる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #outer{
+        border: 1px solid gray; /* わかりやすいように境界線を引く */
+        width: 500px;
+    }
+
+    #box{
+        border: 1px solid red;  /* わかりやすいように境界線を引く */
+        margin: 10px;           /* 周りに余白をつける */
+        padding: 10px;          /* 内部に余白をつける */
+    }
+  </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="box">中身</div>
+    </div>
+</body>
+</html>
+```
+`margin`や`padding`は上下左右すべてに余白を設定してくれるが、上だけまたは下だけに余白をつけたいこともある。そういった場合はそれ専用のプロパティが用意されている。
+
+|  値  | 内容 |
+|:----:|-----|
+|padding-top| 内部の「上」に余白を設定する |
+|padding-bottom| 内部の「下」に余白を設定する |
+|padding-left| 内部の「左」に余白を設定する |
+|padding-right| 内部の「右」に余白を設定する |
+|margin-top| 外側の「上」に余白を設定する |
+|margin-bottom| 外側の「下」に余白を設定する |
+|margin-left| 外側の「左」に余白を設定する |
+|margin-right| 外側の「右」に余白を設定する |
+
+
+
+
 ### 配置方法
 ### 背景色
 ### 背景画像
