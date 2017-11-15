@@ -168,7 +168,7 @@ h1{
   <title>Hello!</title>
   <style>
     .description{
-        color: gray;
+        font-size: 36pt;
     }
   </style>
 </head>
@@ -179,6 +179,36 @@ h1{
 </body>
 </html>
 ```
+
+フォントサイズの値は以下のように、「サイズ名」「em」「ex」「%」で指定することができる。
+```css
+/* <absolute-size> 値 */
+font-size: xx-small;
+font-size: x-small;
+font-size: small;
+font-size: medium;
+font-size: large;
+font-size: x-large;
+font-size: xx-large;
+
+/* <relative-size> 値 */
+font-size: larger;
+font-size: smaller;
+
+/* <length> 値 */
+font-size: 12px;
+font-size: 0.8em;
+
+/* <percentage> 値 */
+font-size: 80%;
+
+/* グローバル値 */
+font-size: inherit;
+font-size: initial;
+font-size: unset;
+```
+※[MDN](https://developer.mozilla.org/ja/docs/Web/CSS/font-size)より引用。
+
 
 
 ### フォント種類
