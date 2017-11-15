@@ -130,8 +130,57 @@ h1{
 
 ## プロパティ
 ### 文字色
+色を指定する箇所は「色名」の他に、RGBなどでも指定ができる。　以下の例はすべて同じ色。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .description-1{
+        color: gray;
+    }
+    .description-2{
+        color: #808080;
+    }
+    .description-3{
+        color: rgb(128, 128, 128);
+    }
+  </style>
+</head>
+<body>
+  <h1>フルーツ</h1>
+  <h2>アップル</h2>
+  <p class="description-1">りんごは冬の果物</p>
+  <p class="description-2">りんごは冬の果物</p>
+  <p class="description-3">りんごは冬の果物</p>
+</body>
+</html>
+```
 
 ### フォントサイズ
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .description{
+        color: gray;
+    }
+  </style>
+</head>
+<body>
+  <h1>フルーツ</h1>
+  <h2>アップル</h2>
+  <p class="description">りんごは冬の果物</p>
+</body>
+</html>
+```
+
+
 ### フォント種類
 ### 幅
 ### 高さ
