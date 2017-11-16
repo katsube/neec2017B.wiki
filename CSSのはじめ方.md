@@ -445,6 +445,41 @@ paddingプロパティを使用すると指定した要素の内部に、margin�
 また`top`, `left`の他に、`bottom`, `right`もあり、必要に応じて使い分ける。
 
 ### 背景色
+背景色の設定は`background-color`プロパティを使用する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box{
+        margin: 10px;
+        padding: 10px;
+        width: 100px;
+        height: 100px;
+    }
+
+    #box-1{
+        background-color: red;
+    }
+    #box-2{
+        background-color: blue;
+    }
+    #box-3{
+        background-color: yellow;
+    }
+  </style>
+</head>
+<body>
+    <div id="box-1" class="box"></div>
+    <div id="box-2" class="box"></div>
+    <div id="box-3" class="box"></div>
+</body>
+</html>
+```
+
+
 
 ### 背景画像
 ### カーソル
