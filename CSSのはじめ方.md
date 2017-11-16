@@ -490,16 +490,29 @@ paddingプロパティを使用すると指定した要素の内部に、margin�
   <style>
     #box{
         background-image: url(https://s3-ap-northeast-1.amazonaws.com/neec2017a/bg_uyuni.jpg);
-        width: ８００px;
+        width: 800px;
         height: 534px;
+    }
+    
+    #inner{
+    	position: absolute;
+    	top: 217px;
+    	left: 300px;
+    	width: 200px;
+    	height: 100px;
+    	line-height: 100px;
+    	text-align: center;
+    	background-color: rgba(255, 255, 255, 0.6);
     }
   </style>
 </head>
 <body>
-    <div id="box></div>
+    <div id="box">
+        <div id="inner">テキスト</div>
+    </div>
 </body>
 </html>
-
+```
 
 
 ### カーソル
