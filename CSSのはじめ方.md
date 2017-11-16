@@ -479,7 +479,27 @@ paddingプロパティを使用すると指定した要素の内部に、margin�
 </html>
 ```
 
-
-
 ### 背景画像
+背景色の設定は`background-color`プロパティを使用する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #box{
+        background-image: url(https://s3-ap-northeast-1.amazonaws.com/neec2017a/bg_uyuni.jpg);
+        width: ８００px;
+        height: 534px;
+    }
+  </style>
+</head>
+<body>
+    <div id="box></div>
+</body>
+</html>
+
+
+
 ### カーソル
