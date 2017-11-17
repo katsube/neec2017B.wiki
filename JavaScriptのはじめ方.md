@@ -24,6 +24,7 @@
 ```
 
 ### タグのイベント属性に記述
+最近は推奨されていないが、フォーム部品などに記述することができる。
 ```html
 <!DOCTYPE html>
 <html>
@@ -37,12 +38,12 @@
   <form>
     <button onclick="alert('Hello JS');">ボタン</button>
   </form>
-
 </body>
 </html>
 ```
 
 ### 外部ファイルに記述
+src属性で外部のJSファイルを読み込める。これもheadやbody内のいずれかに記述することができるが、パフォーマンスの観点からbodyの終了タグ前に記述することが多い。
 ```html
 <!DOCTYPE html>
 <html>
