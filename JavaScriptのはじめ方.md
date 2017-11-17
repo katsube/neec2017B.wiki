@@ -17,6 +17,9 @@
     1. [キーボード](#キーボード) - key(down|press|up)
     1. [フォーム](#フォーム) - submit, reset, change, focus, blur, select
     1. [ウィンドウ](#ウィンドウ) - resize
+1. [HTML操作](#HTML操作)
+    1. [内容を変更する](#内容を変更する)
+    1. [CSSを操作する](#cssを操作する)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
