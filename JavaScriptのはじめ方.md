@@ -11,7 +11,7 @@
     1. [FireFox](#firefox)
         1. [開発ツールの起動](#開発ツールの起動)
 1. [イベント処理](#イベント処理)
-    1. [読み込み完了](#読み込み完了) - load, unload
+    1. [読み込み完了](#読み込み完了) - load, beforeunload
     1. [クリック](#クリック) - click, dbclick
     1. [マウス](#マウス) - contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
     1. [キーボード](#キーボード) - key(down|press|up)
