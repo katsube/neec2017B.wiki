@@ -1,5 +1,7 @@
 ## 目次
-1. JavaScriptの記述場所
+1. [JavaScriptの記述場所](#javascriptの記述場所)
+1. [デバッグ方法](#デバッグ方法)
+    1. [GoogleChrome](#googlechrome)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -64,3 +66,6 @@ src属性で外部のJSファイルを読み込める。これもheadやbody内�
  */
 alert('Hello JS');
 ```
+
+## デバッグ方法
+### GoogleChrome
