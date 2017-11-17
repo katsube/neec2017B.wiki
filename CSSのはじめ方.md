@@ -516,7 +516,35 @@ paddingプロパティを使用すると指定した要素の内部に、margin�
 
 ### カーソル
 ```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box{
+    	border: 1px solid gray;
+        width: 100px;
+        height: 100px;
+    }
 
+    #box-1{ cursor: pointer; }
+    #box-2{ cursor: crosshair; }
+    #box-3{ cursor: move; }
+    #box-4{ cursor: wait; }
+    #box-5{ cursor: help; }
+    #box-6{ cursor: url('https://s3-ap-northeast-1.amazonaws.com/neec2017a/cur.png'), auto; }
+  </style>
+</head>
+<body>
+    <div id="box-1" class="box">pointer</div>
+    <div id="box-2" class="box">crosshair</div>
+    <div id="box-3" class="box">move</div>
+    <div id="box-4" class="box">wait</div>
+    <div id="box-5" class="box">help</div>
+    <div id="box-6" class="box">url()</div>
+</body>
+</html>
 ```
 
 |   値        |  内容                  |
