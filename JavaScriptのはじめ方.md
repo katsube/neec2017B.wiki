@@ -8,6 +8,8 @@
         1. [Sources](#sources)
         1. [Network](#network)
         1. [Application](#application)
+    1. [FireFox](#firefox)
+        1. [開発ツールの起動](#開発ツールの起動)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -123,3 +125,12 @@ console.log(arr);
 #### Application
 ブラウザがローカルに保存している内容(Cookie, WebStorage, 各種キャッシュなど)や定義、ServiceWorkerなどを確認できます。  
 ![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug7.png)  
+
+
+### FireFox
+#### 開発ツールの起動
+1. 開発ツールを起動します。メニューから「開発ツール＞開発ツールを表示」とたどる  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug1.png)  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug2.png)  
+1. 以下の画面が表示されます。  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
