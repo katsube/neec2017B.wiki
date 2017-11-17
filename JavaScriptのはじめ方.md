@@ -69,8 +69,20 @@ alert('Hello JS');
 
 ## デバッグ方法
 ### GoogleChrome
+#### 起動方法
 1. デバッグ中に機能拡張がいたずらをしたり、機能拡張のメッセージが表示される場合があるので、機能拡張をOFFにするか[ポータブル版のGoogleChrome](https://portableapps.com/apps/internet/google_chrome_portable)などで行うとトラブルが少ない
 1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどる  
 ![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug1.png)
 1. 以下のような画面になる（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
 ![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug2.png)
+
+#### 主要な機能
+##### Elements
+現在画面に表示されているHTMLなどをツリー状に表示してくれます。JSなどでHTMLを改変した場合は、それ合わせてリアルタイムに表示内容が変わります。
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug3.png)
+
+また
+* タグを一時的に書き換えて表示結果を確認する (保存はされない)
+* タグが画面上でどこに位置するか視覚的に表示
+* タグにどのようなスタイル(CSS)が指定されているか表示、一時的にON/OFFも
+といった充実した機能が含まれています。
