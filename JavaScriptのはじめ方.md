@@ -134,3 +134,5 @@ console.log(arr);
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug2.png)  
 1. 以下の画面が表示される （表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
+
+各種機能についてはGoogleChromeと近しいためここでの説明は割愛する。
