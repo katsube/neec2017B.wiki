@@ -12,7 +12,7 @@
         1. [開発ツールの起動](#開発ツールの起動)
 1. [イベント処理](#イベント処理)
     1. [読み込み完了](#読み込み完了) - load, beforeunload
-    1. [クリック](#クリック) - click, dbclick
+    1. [クリック](#クリック) - click, dblclick
     1. [マウス](#マウス) - contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
     1. [キーボード](#キーボード) - key(down|press|up)
     1. [フォーム](#フォーム) - submit, reset, change, focus, blur, select
@@ -204,7 +204,31 @@ console.log(arr);
 ```
 
 ### クリック
-click, dbclick
+[click](https://developer.mozilla.org/ja/docs/Web/Events/click)イベントで、特定のタグをクリックした際の挙動を指定できる。クリックではなくダブルクリックを捕捉したい場合は[dblclick](https://developer.mozilla.org/ja/docs/Web/Events/dblclick)イベントを使用する。なお`click`と`dblclick`は通常同じタグへ同時に指定しても期待した通りには動作しない点に注意。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <form>
+    <button type="button" id="btn">Click Me!</button>
+  </form>
+
+  <script>
+    var btn = document.querySelector('#btn');     //ボタンのオブジェクトを取得
+    btn.addEventListener("click", function(e) {   //イベント設定
+        alert('(ﾟ∀ﾟ)');
+    });
+  </script>
+</body>
+</html>
+```
+
+
 
 ### マウス
 contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
