@@ -13,7 +13,7 @@
 1. [イベント処理](#イベント処理)
     1. [読み込み完了](#読み込み完了) - load, beforeunload
     1. [クリック](#クリック) - click, dblclick
-    1. [マウス](#マウス) - contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
+    1. [マウス](#マウス) - mouse(down|up|over|enter|out|leave|move), contextmenu, wheel
     1. [キーボード](#キーボード) - key(down|press|up)
     1. [フォーム](#フォーム) - submit, reset, change, focus, blur, select
     1. [ウィンドウ](#ウィンドウ) - resize
@@ -228,10 +228,34 @@ console.log(arr);
 </html>
 ```
 
-
-
 ### マウス
-contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
+#### マウスと要素の当たり判定
+[mouseenter](https://developer.mozilla.org/ja/docs/Web/Events/mouseenter)で指定した要素と重なり合った場合に、[mouseleave](https://developer.mozilla.org/ja/docs/Web/Events/mouseleave)で指定した要素から離れた場合のイベントを捕捉できます。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <p><img id="uyuni" src="https://s3-ap-northeast-1.amazonaws.com/neec2017a/bg_uyuni.jpg"></p>
+
+  <script>
+    var uyuni = document.querySelector('#uyuni');       //画像のオブジェクトを取得
+
+    uyuni.addEventListener("mouseenter", function(e) {   //マウスカーソルが重なった
+        console.log('mouseenter', e);
+    });
+    uyuni.addEventListener("mouseleave", function(e) {  //マウスカーソルが離れた
+        console.log('mouseleave', e);
+    });
+  </script>
+</body>
+</html>
+```
+contextmenu, wheel, mouse(down|up|over|enter|out|leave|move)
 
 ### キーボード
 key(down|press|up)
