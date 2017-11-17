@@ -92,3 +92,15 @@ alert('Hello JS');
 といった充実した機能が含まれています。
 
 #### Console
+JSが実行された際に、エラーやワーニングが発生した場合にここに表示されます。またConsoleで直接JavaScriptを実行することも可能です。JSのビルドイン関数(クラス)などはもちろん、現在表示しているページ中で関数やクラスを直接実行できます。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug4.png)  
+
+またJS内から直接このConsoleに文字列や変数などを表示させることも可能。
+```javascript
+//ConsoleにHelloWorldと表示
+console.log('HelloWorld');
+
+//配列をConsoleに表示 (Console上ではわかりやすく表示してくれる)
+var arr = [1,2,3,4,5];
+console.log(arr);
+```
