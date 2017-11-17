@@ -150,7 +150,58 @@ console.log(arr);
 
 ## イベント処理
 ### 読み込み完了
-load, unload
+ページ内のHTMLの読み込みが完了した段階で[load](https://developer.mozilla.org/ja/docs/Web/Reference/Events/load)イベントが発火する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+
+  <script>
+    // 最近の記述方法
+    document.addEventListener("load", function(event) {
+      // 読み込み完了時の処理
+      console.log('loaded');
+    });
+
+    // 古い書き方
+    window.onload = function(){
+      // 読み込み完了時の処理
+      console.log('loaded');
+    }
+  </script>
+</body>
+</html>
+```
+
+[beforeunload](https://developer.mozilla.org/ja/docs/Web/Reference/Events/beforeunload)イベントは現在のページから、他のページへ遷移する直前に発火する。何らかの処理を挟むことが可能になり、文字列を`return`すれば確認用のダイアログを表示してくれる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <p><a href="https://www.google.com">Google</a></p>
+
+  <script>
+    // バックボタンやリンクなどで他のページへ遷移する直前に発火
+    window.addEventListener("beforeunload", function(e) {
+      var confirmationMessage = "他のページへ移動しても良いですか？";
+
+      e.returnValue = confirmationMessage;     // Gecko and Trident
+      return(confirmationMessage);             // Gecko and WebKit
+    });
+  </script>
+</body>
+</html>
+```
 
 ### クリック
 click, dbclick
