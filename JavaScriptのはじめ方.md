@@ -278,7 +278,34 @@ console.log(arr);
 ```
 
 ### キーボード
-key(down|press|up)
+[keydown](https://developer.mozilla.org/ja/docs/Web/Events/keydown)でキーボードのキーを押した瞬間、[keyup](https://developer.mozilla.org/ja/docs/Web/Events/keyup)でキーを戻した時のイベントが捕捉できます。なお押している間は`keydown`イベントが発火され続ける。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <form>
+    <textarea id="txt" rows="30" cols="5"></textarea>
+  </form>
+
+  <script>
+    var txt = document.querySelector('#txt');       //テキストエリアのオブジェクトを取得
+
+    txt.addEventListener("keydown", function(e) {  //キーを押した
+        console.log('keydown', e);
+    });
+    txt.addEventListener("keyup", function(e) {   //キーを押して戻した
+        console.log('keyup', e);
+    });
+  </script>
+</body>
+</html>
+```
+`keydown`と似た[keypress](https://developer.mozilla.org/ja/docs/Web/Events/keypress)イベントがあるが、こちらはいわゆるEnterや矢印キーなどでは発火せず文字のみに反応する。状況に応じて使い分ける。
 
 ### フォーム
 submit, reset, change, focus, blur, select
