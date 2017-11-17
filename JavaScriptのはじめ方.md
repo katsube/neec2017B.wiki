@@ -146,3 +146,29 @@ console.log(arr);
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
 
 各種機能についてはGoogleChromeと近しいためここでの説明は割愛する。
+
+
+## イベント処理
+### 読み込み完了
+load, unload
+
+### クリック
+click, dbclick
+
+### マウス
+contextmenu, wheel, onmouse(down|up|over|enter|out|leave|move)
+
+### キーボード
+key(down|press|up)
+
+### フォーム
+submit, reset, change, focus, blur, select
+
+### ウィンドウ
+resize
+
+## HTML操作
+### 内容を変更する
+### CSSを操作する
+
+
