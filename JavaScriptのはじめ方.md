@@ -132,5 +132,5 @@ console.log(arr);
 1. 開発ツールを起動します。メニューから「開発ツール＞開発ツールを表示」とたどる  
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug1.png)  
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug2.png)  
-1. 以下の画面が表示されます。  
+1. 以下の画面が表示される （表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
