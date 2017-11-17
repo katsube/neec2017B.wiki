@@ -5,6 +5,9 @@
         1. [デベロッパーツールの起動](#デベロッパーツールの起動)
         1. [Elements](#elements)
         1. [Console](#console)
+        1. [Sources](#sources)
+        1. [Network](#network)
+        1. [Application](#application)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -104,3 +107,19 @@ console.log('HelloWorld');
 var arr = [1,2,3,4,5];
 console.log(arr);
 ```
+
+#### Sources
+現在表示中のページが外部からどのようなファイルを読み込んでいるかをドメイン別に表示してくれる。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug5.png)  
+
+#### Network
+サーバに対してどのようなリクエストが行われたか詳細を表示してくれる。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug6.png)  
+
+* リクエスト開始から終了までの時間
+* リクエスト内容
+* レスポンス内容
+
+#### Application
+ブラウザがローカルに保存している内容(Cookie, WebStorage, 各種キャッシュなど)や定義、ServiceWorkerなどを確認できます。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug7.png)  
