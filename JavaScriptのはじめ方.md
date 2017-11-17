@@ -69,3 +69,7 @@ alert('Hello JS');
 
 ## デバッグ方法
 ### GoogleChrome
+1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどります。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug1.png)
+1. 以下のような画面になります（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug2.png)
