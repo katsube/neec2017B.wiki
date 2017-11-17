@@ -230,7 +230,7 @@ console.log(arr);
 
 ### マウス
 #### マウスと要素の当たり判定
-[mouseenter](https://developer.mozilla.org/ja/docs/Web/Events/mouseenter)で指定した要素と重なり合った場合に、[mouseleave](https://developer.mozilla.org/ja/docs/Web/Events/mouseleave)で指定した要素から離れた場合のイベントを捕捉できます。
+[mouseenter](https://developer.mozilla.org/ja/docs/Web/Events/mouseenter)で指定した要素と重なり合った場合に、[mouseleave](https://developer.mozilla.org/ja/docs/Web/Events/mouseleave)で指定した要素から離れた場合のイベントを捕捉できる。
 ```html
 <!DOCTYPE html>
 <html>
@@ -245,7 +245,7 @@ console.log(arr);
   <script>
     var uyuni = document.querySelector('#uyuni');       //画像のオブジェクトを取得
 
-    uyuni.addEventListener("mouseenter", function(e) {   //マウスカーソルが重なった
+    uyuni.addEventListener("mouseenter", function(e) {  //マウスカーソルが重なった
         console.log('mouseenter', e);
     });
     uyuni.addEventListener("mouseleave", function(e) {  //マウスカーソルが離れた
@@ -255,7 +255,26 @@ console.log(arr);
 </body>
 </html>
 ```
-contextmenu, wheel, mouse(down|up|over|enter|out|leave|move)
+
+またマウスのボタンを押した時、押した指を戻した時といったイベントや、いわゆる右クリック、マウスホイールのイベントも捕捉可能だ。なお以下のように`mousedown`と`contextmenu`を同時に同じ要素に指定し右クリックすると、2つのイベントが同時に着火する点に注意すること。
+```html
+<script>
+  var uyuni = document.querySelector('#uyuni');       //画像のオブジェクトを取得
+
+  uyuni.addEventListener("mousedown", function(e) {   //マウスのボタンを押した
+      console.log('mousedown', e);
+  });
+  uyuni.addEventListener("mouseup", function(e) {     //マウスのボタンを押した後に戻した
+      console.log('mouseup', e);
+  });
+  uyuni.addEventListener("contextmenu", function(e) {   //右クリック
+      console.log('contextmenu', e);
+  });
+  uyuni.addEventListener("wheel", function(e) {         //ホイール
+      console.log('wheel', e);
+  });
+</script>
+```
 
 ### キーボード
 key(down|press|up)
