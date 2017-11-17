@@ -70,7 +70,7 @@ alert('Hello JS');
 ## デバッグ方法
 ### GoogleChrome
 1. デバッグ中に機能拡張がいたずらをしたり、機能拡張のメッセージが表示される場合があるので、機能拡張をOFFにするか[ポータブル版のGoogleChrome](https://portableapps.com/apps/internet/google_chrome_portable)などで行うとトラブルが少ない
-1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどる
+1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどる  
 ![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug1.png)
-1. 以下のような画面になる（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）
+1. 以下のような画面になる（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
 ![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug2.png)
