@@ -431,6 +431,49 @@ canvas.addEventListener("mousemove", function(e) {
 
 ## HTML操作
 ### 内容を変更する
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #canvas{width:200px; height:200px; border:1px solid gray;}
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas">
+    ※ここが変化するよ
+  </div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画領域のオブジェクトを取得
+    var list   = [
+        "りんご&#127822;"
+      , "パイナップル&#127821;"
+      , "バナナ&#127820;"
+      , "洋なし&#127824;"
+      , "もも&#127825;"
+      , "さくらんぼ&#127826;"
+      , "イチゴ&#127827;"
+      , "メロン&#127816;"
+    ];
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      var i = Math.floor(Math.random() * 100) % list.length;
+      canvas.innerHTML = list[i];
+    });
+  </script>
+</body>
+</html>
+```
+
 ### CSSを操作する
 
 
