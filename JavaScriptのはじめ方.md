@@ -255,6 +255,16 @@ console.log(arr);
 </body>
 </html>
 ```
+マウスが動いた際のイベントは[mousemove](https://developer.mozilla.org/ja/docs/Web/Events/mousemove)となる。マウスが動き続けている間イベントが発生し続ける。
+```html
+<script>
+  var uyuni = document.querySelector('#uyuni');      //画像のオブジェクトを取得
+
+  uyuni.addEventListener("mousemove", function(e) {  //マウスカーソルが動いた
+    console.log('mousemove', e);
+  });
+</script>
+```
 
 #### マウスボタン
 またマウスのボタンを押した時、押した指を戻した時といったイベントや、いわゆる右クリック、マウスホイールのイベントも捕捉可能だ。なお以下のように`mousedown`と`contextmenu`を同時に同じ要素に指定し右クリックすると、2つのイベントが同時に着火する点に注意すること。
