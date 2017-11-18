@@ -560,9 +560,68 @@ btn.addEventListener("click", function(e) {   //クリックされた
   message.parentNode.removeChild(message);
 });
 ```
+
 ### 属性
 #### 属性を取得する
+[element.getAttribute](https://developer.mozilla.org/ja/docs/Web/API/Element/getAttribute)を参照することで属性の値を取得できる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <img id="uyuni" src="https://s3-ap-northeast-1.amazonaws.com/neec2017a/bg_uyuni.jpg">
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn   = document.querySelector("#btn");    //ボタンのオブジェクトを取得
+    var uyuni = document.querySelector("#uyuni");  //画像のオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      var src = uyuni.getAttribute("src");
+      console.log(src);
+    });
+  </script>
+</body>
+</html>
+```
+
 #### 属性を変更する
+[element.setAttribute](https://developer.mozilla.org/ja/docs/Web/API/Element/setAttribute)で属性の値を変更できる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <img id="uyuni" src="https://s3-ap-northeast-1.amazonaws.com/neec2017a/bg_uyuni.jpg">
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn   = document.querySelector("#btn");    //ボタンのオブジェクトを取得
+    var uyuni = document.querySelector("#uyuni");  //画像のオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      uyuni.setAttribute("src", "https://s3-ap-northeast-1.amazonaws.com/neec2017a/MachuPicchu.jpg");
+    });
+  </script>
+</body>
+</html>
+```
+
+
 #### 属性を削除する
 
 ### CSSを操作する
