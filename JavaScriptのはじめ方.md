@@ -22,6 +22,7 @@
         1. [フォーム部品の様々なイベント](#フォーム部品の様々なイベント)
         1. [フォームの送信をコントロール](#フォームの送信をコントロール)
 1. [HTML操作](#HTML操作)
+    1. [内容を取得する](#内容を取得する)
     1. [内容を変更する](#内容を変更する)
     1. [CSSを操作する](#cssを操作する)
 
@@ -430,6 +431,43 @@ canvas.addEventListener("mousemove", function(e) {
 ```
 
 ## HTML操作
+### 内容を取得する
+[element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)を参照することでタグの内容を取得できる。`innerHTML`の箇所を[textContent](https://developer.mozilla.org/ja/docs/Web/API/Node/textContent)とするとタグが削除され素のテキストが取得できる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #message{width:200px; height:200px; border:1px solid gray;}
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="message">
+    <strong>蝶</strong>のように舞、8時頃に帰る
+  </div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn     = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var message = document.querySelector("#message");  //描画領域のオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      var txt1 = message.innerHTML;
+      var txt2 = message.textContent;
+      console.log(txt1);
+      console.log(txt2);
+    });
+  </script>
+</body>
+</html>
+```
+
 ### 内容を変更する
 [element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)にHTMLを代入することで、当該タグの内容を書き換えることができる。HTMLではなく素のテキストを挿入したい場合は`innerHTML`の箇所を[textContent](https://developer.mozilla.org/ja/docs/Web/API/Node/textContent)とします。
 ```html
