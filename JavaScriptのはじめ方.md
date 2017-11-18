@@ -310,8 +310,9 @@ console.log(arr);
     var click_flag = false;
 
     //マウスのボタンを押下している間はフラグを立てる
-    canvas.addEventListener("mousedown", function(e) { click_flag = true;  });
-    canvas.addEventListener("mouseup",   function(e) { click_flag = false; });
+    canvas.addEventListener("mousedown",  function(e){ click_flag = true;  });
+    canvas.addEventListener("mouseup",    function(e){ click_flag = false; });
+    canvas.addEventListener("mouseleave", function(e){ click_flag = false; });
     
     //マウスが動いている、なおかつクリックしている間だけ処理を実行
     canvas.addEventListener("mousemove", function(e) {
@@ -324,6 +325,14 @@ console.log(arr);
 </html>
 ```
 
+次のようにも書けることを期待したいが、現状だとブラウザにより実装状況が異なるため、残念ながらまともに使えない。
+```javascript
+canvas.addEventListener("mousemove", function(e) {
+  if( e.button >= 1 ){
+    console.log('click & mousemove', e);
+  }
+});
+```
 
 ### キーボード
 [keydown](https://developer.mozilla.org/ja/docs/Web/Events/keydown)でキーボードのキーを押した瞬間、[keyup](https://developer.mozilla.org/ja/docs/Web/Events/keyup)でキーを戻した時のイベントが捕捉できます。なお押している間は`keydown`イベントが発火され続ける。
