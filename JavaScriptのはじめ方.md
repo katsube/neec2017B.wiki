@@ -18,8 +18,9 @@
         1. [マウスのボタン操作](#マウスのボタン操作)
         1. [マウスのクリックと動きを同時に捕捉する](#マウスのクリックと動きを同時に捕捉する)
     1. [キーボード](#キーボード) - key(down|press|up)
-    1. [フォーム](#フォーム) - submit, reset, change, focus, blur, select
-    1. [ウィンドウ](#ウィンドウ) - resize
+    1. [フォーム](#フォーム) - submit, change, focus, blur, select
+        1. [フォーム部品の様々なイベント](#フォーム部品の様々なイベント)
+        1. [フォームの送信をコントロール](#フォームの送信をコントロール)
 1. [HTML操作](#HTML操作)
     1. [内容を変更する](#内容を変更する)
     1. [CSSを操作する](#cssを操作する)
@@ -365,10 +366,67 @@ canvas.addEventListener("mousemove", function(e) {
 `keydown`と似た[keypress](https://developer.mozilla.org/ja/docs/Web/Events/keypress)イベントがあるが、こちらはいわゆるEnterや矢印キーなどでは発火せず文字のみに反応する。状況に応じて使い分ける。
 
 ### フォーム
-submit, reset, change, focus, blur, select
+#### フォーム部品の様々なイベント
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <form>
+    <input type="text" id="txt">
+  </form>
 
-### ウィンドウ
-resize
+  <script>
+    var txt = document.querySelector('#txt');     //テキストボックスのオブジェクトを取得
+
+    txt.addEventListener("change", function(e) {  //内容が変更された
+        console.log('change', e);
+    });
+    txt.addEventListener("focus", function(e) {   //フォーカスされた
+        console.log('focus', e);
+    });
+    txt.addEventListener("blur", function(e) {    //フォーカスが外れた
+        console.log('blur', e);
+    });
+    txt.addEventListener("select", function(e) {  //文字列等が選択された（マウスやキーボードで選択する）
+        console.log('select', e);
+    });
+  </script>
+</body>
+</html>
+```
+
+#### フォームの送信をコントロール
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <form id="frm">
+    <input type="text" name="foo">
+    <button>送信</button>
+  </form>
+
+  <script>
+    var frm = document.querySelector('#frm');     //フォームのオブジェクトを取得
+
+    frm.addEventListener("submit", function(e) {  //送信イベントが発生した
+      if( ! confirm('本当に送信しても良い？') ){
+        e.preventDefault();    //イベントをキャンセル
+      }
+    });
+  </script>
+</body>
+</html>
+```
 
 ## HTML操作
 ### 内容を変更する
