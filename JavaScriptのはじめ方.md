@@ -24,6 +24,10 @@
 1. [HTML操作](#HTML操作)
     1. [内容を取得する](#内容を取得する)
     1. [内容を変更する](#内容を変更する)
+    1. [内容を削除する](#内容を削除する)
+    1. [属性を取得する](#属性を取得する)
+    1. [属性を変更する](#属性を変更する)
+    1. [属性を削除する](#属性を削除する)
     1. [CSSを操作する](#cssを操作する)
 
 ## JavaScriptの記述場所
@@ -512,6 +516,50 @@ canvas.addEventListener("mousemove", function(e) {
 </body>
 </html>
 ```
+### 内容を削除する
+[element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)にnullや空文字列を代入すれば内容を削除することができる。element自身は残る。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #message{width:200px; height:200px; border:1px solid gray;}
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="message">
+    <strong>蝶</strong>のように舞、8時頃に帰る
+  </div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn     = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var message = document.querySelector("#message");  //描画領域のオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      message.textContent = null;
+    });
+  </script>
+</body>
+</html>
+```
+div自身も削除したい場合は以下のように記述する。
+```javascript
+btn.addEventListener("click", function(e) {   //クリックされた
+  // message.textContent = null;
+  message.parentNode.removeChild(message);
+});
+```
+
+### 属性を取得する
+### 属性を変更する
+### 属性を削除する
 
 ### CSSを操作する
 
