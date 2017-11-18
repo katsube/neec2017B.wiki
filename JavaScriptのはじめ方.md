@@ -431,6 +431,7 @@ canvas.addEventListener("mousemove", function(e) {
 
 ## HTML操作
 ### 内容を変更する
+[element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)にHTMLを代入することで、当該タグの内容を書き換えることができる。HTMLではなく素のテキストを挿入したい場合は`innerHTML`の箇所を[textContent](https://developer.mozilla.org/ja/docs/Web/API/Node/textContent)とします。
 ```html
 <!DOCTYPE html>
 <html>
