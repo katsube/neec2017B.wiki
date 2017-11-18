@@ -14,6 +14,9 @@
     1. [読み込み完了](#読み込み完了) - load, beforeunload
     1. [クリック](#クリック) - click, dblclick
     1. [マウス](#マウス) - mouse(down|up|over|enter|out|leave|move), contextmenu, wheel
+        1. [マウスと要素の当たり判定](#マウスと要素の当たり判定)
+        1. [マウスのボタン操作](#マウスのボタン操作)
+        1. [マウスのクリックと動きを同時に捕捉する](#マウスのクリックと動きを同時に捕捉する)
     1. [キーボード](#キーボード) - key(down|press|up)
     1. [フォーム](#フォーム) - submit, reset, change, focus, blur, select
     1. [ウィンドウ](#ウィンドウ) - resize
@@ -266,7 +269,7 @@ console.log(arr);
 </script>
 ```
 
-#### マウスボタン
+#### マウスのボタン操作
 またマウスのボタンを押した時、押した指を戻した時といったイベントや、いわゆる右クリック、マウスホイールのイベントも捕捉可能だ。なお以下のように`mousedown`と`contextmenu`を同時に同じ要素に指定し右クリックすると、2つのイベントが同時に着火する点に注意すること。
 ```html
 <script>
@@ -286,6 +289,41 @@ console.log(arr);
   });
 </script>
 ```
+
+#### マウスのクリックと動きを同時に捕捉する
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    #canvas{width:200px; height:200px; border:1px solid gray;}
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas"></div>
+
+  <script>
+    var canvas = document.querySelector('#canvas');
+    var click_flag = false;
+
+    //マウスのボタンを押下している間はフラグを立てる
+    canvas.addEventListener("mousedown", function(e) { click_flag = true;  });
+    canvas.addEventListener("mouseup",   function(e) { click_flag = false; });
+    
+    //マウスが動いている、なおかつクリックしている間だけ処理を実行
+    canvas.addEventListener("mousemove", function(e) {
+       if(click_flag){
+         console.log('click & mousemove', e);
+       }
+    });
+  </script>
+</body>
+</html>
+```
+
 
 ### キーボード
 [keydown](https://developer.mozilla.org/ja/docs/Web/Events/keydown)でキーボードのキーを押した瞬間、[keyup](https://developer.mozilla.org/ja/docs/Web/Events/keyup)でキーを戻した時のイベントが捕捉できます。なお押している間は`keydown`イベントが発火され続ける。
