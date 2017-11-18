@@ -22,13 +22,16 @@
         1. [フォーム部品の様々なイベント](#フォーム部品の様々なイベント)
         1. [フォームの送信をコントロール](#フォームの送信をコントロール)
 1. [HTML操作](#HTML操作)
-    1. [内容を取得する](#内容を取得する)
-    1. [内容を変更する](#内容を変更する)
-    1. [内容を削除する](#内容を削除する)
-    1. [属性を取得する](#属性を取得する)
-    1. [属性を変更する](#属性を変更する)
-    1. [属性を削除する](#属性を削除する)
-    1. [CSSを操作する](#cssを操作する)
+    1. [文書情報](#文書情報)
+        1. [内容を取得する](#内容を取得する)
+        1. [内容を変更する](#内容を変更する)
+        1. [内容を削除する](#内容を削除する)
+    1. [属性](#属性)
+        1. [属性を取得する](#属性を取得する)
+        1. [属性を変更する](#属性を変更する)
+        1. [属性を削除する](#属性を削除する)
+    1. [CSS](#css)
+        1. [CSSを操作する](#cssを操作する)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -435,7 +438,8 @@ canvas.addEventListener("mousemove", function(e) {
 ```
 
 ## HTML操作
-### 内容を取得する
+### 文書情報
+#### 内容を取得する
 [element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)を参照することでタグの内容を取得できる。`innerHTML`の箇所を[textContent](https://developer.mozilla.org/ja/docs/Web/API/Node/textContent)とするとタグが削除され素のテキストが取得できる。
 ```html
 <!DOCTYPE html>
@@ -472,7 +476,7 @@ canvas.addEventListener("mousemove", function(e) {
 </html>
 ```
 
-### 内容を変更する
+#### 内容を変更する
 [element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)にHTMLを代入することで、当該タグの内容を書き換えることができる。HTMLではなく素のテキストを挿入したい場合は`innerHTML`の箇所を[textContent](https://developer.mozilla.org/ja/docs/Web/API/Node/textContent)とします。
 ```html
 <!DOCTYPE html>
@@ -516,7 +520,7 @@ canvas.addEventListener("mousemove", function(e) {
 </body>
 </html>
 ```
-### 内容を削除する
+#### 内容を削除する
 [element.innerHTML](https://developer.mozilla.org/ja/docs/Web/API/Element/innerHTML)にnullや空文字列を代入すれば内容を削除することができる。element自身は残る。
 ```html
 <!DOCTYPE html>
@@ -556,10 +560,10 @@ btn.addEventListener("click", function(e) {   //クリックされた
   message.parentNode.removeChild(message);
 });
 ```
-
-### 属性を取得する
-### 属性を変更する
-### 属性を削除する
+### 属性
+#### 属性を取得する
+#### 属性を変更する
+#### 属性を削除する
 
 ### CSSを操作する
 
