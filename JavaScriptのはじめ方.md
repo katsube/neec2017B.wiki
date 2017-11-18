@@ -401,6 +401,7 @@ canvas.addEventListener("mousemove", function(e) {
 ```
 
 #### フォームの送信をコントロール
+次の例では送信ボタンを押されたイベントを拾い、本当に送信してよいか確認用のダイアログを表示している。キャンセルボタンが押された場合はイベントをキャンセルする。これを応用すれば入力された値のチェックを行い正しく入力された場合にのみ次の画面へ遷移するといったことも可能。
 ```html
 <!DOCTYPE html>
 <html>
@@ -410,8 +411,8 @@ canvas.addEventListener("mousemove", function(e) {
 </head>
 <body>
   <h1>Hello HTML</h1>
-  <form id="frm">
-    <input type="text" name="foo">
+  <form id="frm" action="https://www.google.co.jp/search?ie=UTF-8">
+    <input type="text" name="q">
     <button>送信</button>
   </form>
 
