@@ -256,15 +256,28 @@ a  = "He" + "llo";
 a += "World";
 
 /*------------------------------*/
-/* 三項演算子                     */
+/* その他                        */
 /*------------------------------*/
+// 三項演算子
 a = ( a > b)? "foo":bar;
 
+// 配列要素の削除
+var arr1 = [1,2,3];
+var arr2 = {foo:123, bar:"Hello"}
+delete arr1[1];
+delete arr2["foo"];   // どちらかというとハッシュの削除に利用する
 
+// 型の調査
+typeof "Hello";       // "string"
+typeof 123;           // "number"
+typeof true;          // "boolean"
+typeof null;          // "object"
+typeof function(){};  // "function"
+typeof new Date();    // "object"
 ```
 
 #### 優先順位
-![演算子の優先順位](/katsube/neec2017B/wiki/image/js_operator1.png)
+![演算子の優先順位](/katsube/neec2017B/wiki/image/js_operator1.png)  
 ※[MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Expressions_and_Operators)より
 
 ### 変数と配列
