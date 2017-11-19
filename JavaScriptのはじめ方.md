@@ -1,6 +1,5 @@
 ## 目次
 1. [JavaScriptのバージョンと歴史](#javascriptのバージョンと歴史)
-1. [JavaScriptの記述場所](#javascriptの記述場所)
 1. [デバッグ方法](#デバッグ方法)
     1. [GoogleChrome](#googlechrome)
         1. [デベロッパーツールの起動](#デベロッパーツールの起動)
@@ -11,6 +10,7 @@
         1. [Application](#application)
     1. [FireFox](#firefox)
         1. [開発ツールの起動](#開発ツールの起動)
+1. [JavaScriptの記述場所](#javascriptの記述場所)
 1. [基本文法](#基本文法)
     1. [演算子](#演算子)
     1. [変数と配列](#変数と配列)
@@ -87,6 +87,68 @@
 
 ※[Wikipedia](https://ja.wikipedia.org/wiki/ECMAScript)より抜粋
 
+## デバッグ方法
+### GoogleChrome
+#### デベロッパーツールの起動
+1. デバッグ中に機能拡張がいたずらをしたり、機能拡張のメッセージが表示される場合があるので、機能拡張をOFFにするか[ポータブル版のGoogleChrome](https://portableapps.com/apps/internet/google_chrome_portable)などで行うとトラブルが少ない
+1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどる  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug1.png)
+1. 以下のような画面になる（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug2.png)
+
+#### Elements
+現在画面に表示されているHTMLなどをツリー状に表示してくれます。JSなどでHTMLを改変した場合は、それ合わせてリアルタイムに表示内容が変わります。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug3.png)  
+
+また
+
+* タグを一時的に書き換えて表示結果を確認する (保存はされない)
+* タグが画面上でどこに位置するか視覚的に表示
+* タグにどのようなスタイル(CSS)が指定されているか表示、一時的にON/OFFも
+
+といった充実した機能が含まれています。
+
+#### Console
+JSが実行された際に、エラーやワーニングが発生した場合にここに表示されます。またConsoleで直接JavaScriptを実行することも可能です。JSのビルドイン関数(クラス)などはもちろん、現在表示しているページ中で関数やクラスを直接実行できます。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug4.png)  
+
+またJS内から直接このConsoleに文字列や変数などを表示させることも可能。
+```javascript
+//ConsoleにHelloWorldと表示
+console.log('HelloWorld');
+
+//配列をConsoleに表示 (Console上ではわかりやすく表示してくれる)
+var arr = [1,2,3,4,5];
+console.log(arr);
+```
+
+#### Sources
+現在表示中のページが外部からどのようなファイルを読み込んでいるかをドメイン別に表示してくれる。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug5.png)  
+
+#### Network
+サーバに対してどのようなリクエストが行われたか詳細を表示してくれる。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug6.png)  
+
+* リクエスト開始から終了までの時間
+* リクエスト内容
+* レスポンス内容
+
+#### Application
+ブラウザがローカルに保存している内容(Cookie, WebStorage, 各種キャッシュなど)や定義、ServiceWorkerなどを確認できます。  
+![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug7.png)  
+
+
+### FireFox
+#### 開発ツールの起動
+1. 開発ツールを起動します。メニューから「開発ツール＞開発ツールを表示」とたどる  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug1.png)  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug2.png)  
+1. 以下の画面が表示される （表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
+![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
+
+各種機能についてはGoogleChromeと近しいためここでの説明は割愛する。
+
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
 
@@ -151,67 +213,7 @@ src属性で外部のJSファイルを読み込める。これもheadやbody内�
 alert('Hello JS');
 ```
 
-## デバッグ方法
-### GoogleChrome
-#### デベロッパーツールの起動
-1. デバッグ中に機能拡張がいたずらをしたり、機能拡張のメッセージが表示される場合があるので、機能拡張をOFFにするか[ポータブル版のGoogleChrome](https://portableapps.com/apps/internet/google_chrome_portable)などで行うとトラブルが少ない
-1. デベロッパーツールを起動します。メニューから「その他のツール＞デベロッパーツール」とたどる  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug1.png)
-1. 以下のような画面になる（表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug2.png)
 
-#### Elements
-現在画面に表示されているHTMLなどをツリー状に表示してくれます。JSなどでHTMLを改変した場合は、それ合わせてリアルタイムに表示内容が変わります。  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug3.png)  
-
-また
-
-* タグを一時的に書き換えて表示結果を確認する (保存はされない)
-* タグが画面上でどこに位置するか視覚的に表示
-* タグにどのようなスタイル(CSS)が指定されているか表示、一時的にON/OFFも
-
-といった充実した機能が含まれています。
-
-#### Console
-JSが実行された際に、エラーやワーニングが発生した場合にここに表示されます。またConsoleで直接JavaScriptを実行することも可能です。JSのビルドイン関数(クラス)などはもちろん、現在表示しているページ中で関数やクラスを直接実行できます。  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug4.png)  
-
-またJS内から直接このConsoleに文字列や変数などを表示させることも可能。
-```javascript
-//ConsoleにHelloWorldと表示
-console.log('HelloWorld');
-
-//配列をConsoleに表示 (Console上ではわかりやすく表示してくれる)
-var arr = [1,2,3,4,5];
-console.log(arr);
-```
-
-#### Sources
-現在表示中のページが外部からどのようなファイルを読み込んでいるかをドメイン別に表示してくれる。  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug5.png)  
-
-#### Network
-サーバに対してどのようなリクエストが行われたか詳細を表示してくれる。  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug6.png)  
-
-* リクエスト開始から終了までの時間
-* リクエスト内容
-* レスポンス内容
-
-#### Application
-ブラウザがローカルに保存している内容(Cookie, WebStorage, 各種キャッシュなど)や定義、ServiceWorkerなどを確認できます。  
-![デベロッパーツール](https://github.com/katsube/neec2017B/wiki/image/js_chrome_debug7.png)  
-
-
-### FireFox
-#### 開発ツールの起動
-1. 開発ツールを起動します。メニューから「開発ツール＞開発ツールを表示」とたどる  
-![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug1.png)  
-![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug2.png)  
-1. 以下の画面が表示される （表示場所が異なったり、別のウィンドウになっていたり、デフォルトの表示項目が異なる場合もある）  
-![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
-
-各種機能についてはGoogleChromeと近しいためここでの説明は割愛する。
 
 ## 基本文法
 ### 演算子
