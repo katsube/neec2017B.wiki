@@ -870,4 +870,99 @@ element.style.backgroundColor = "red";
 
 ### フォーム操作
 #### フォームに入力されている値を取得する
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    form {
+      /* フォームをページの中央に置く */
+      margin: 0 auto;
+      width: 600px;
+      /* フォームの範囲がわかるようにする */
+      padding: 1em;
+      border: 1px solid #CCC;
+      border-radius: 1em;
+      /* フォント設定 */
+      font-size: 12pt;
+    }
+    label {
+      /* すべてのラベルを同じサイズにして、きちんと揃える */
+      display: inline-block;
+      width: 150px;
+      text-align: right;
+    }
+    form div + div {
+      margin-top: 5px;
+    }
+    #btn-outer{
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <form>
+    <div>
+      <label for="name">テキストボックス:</label>
+      <input type="text" id="name">
+    </div>
+    <div>
+      <label for="kansou">テキストエリア:</label>
+      <textarea id="kansou" rows="10" cols="50"></textarea>
+    </div>
+
+    <div>
+      <label for="address">プルダウン:</label>
+      <select id="address">
+        <option value="1">北海道</option>
+        <option value="2">青森県</option>
+        <!-- 中略 -->
+        <option value="46">鹿児島県</option>
+        <option value="47">沖縄県</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="sex">ラジオボタン:</label>
+      <input type="radio" name="sex" value="male">男性
+      <input type="radio" name="sex" value="female">女性
+    </div>
+
+    <div>
+      <label for="fruit">チェックボックス:</label>
+      <input type="checkbox" name="fruit" value="apple">りんご
+      <input type="checkbox" name="fruit" value="banana">バナナ
+      <input type="checkbox" name="fruit" value="pineapple">パイナップル
+    </div>
+
+    <div id="btn-outer">
+      <button type="button" id="btn">押す</button>
+    </div>
+  </form>
+
+  <script>
+    var btn = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    btn.addEventListener("click", function(e) {   //クリックされた
+      // idを指定し簡単に取ってこれる
+      console.log( "[テキストボックス] ", document.querySelector("#name").value    ); 
+      console.log( "[テキストエリア] ",   document.querySelector("#kansou").value  ); 
+      console.log( "[プルダウン] ",     document.querySelector("#address").value ); 
+      
+      // セレクタを工夫する
+      console.log( "[ラジオボタン] ", document.querySelector("input[name=sex]:checked").value ); 
+
+      // チェックボックスは複数選択されていることを考慮する
+      var checkbox = document.querySelectorAll("input[name=fruit]:checked");  //querySelector"All"
+      checkbox.forEach(function(element, index, array){
+          console.log( "[チェックボックス] ", element.value);
+      });
+    });
+  </script>
+</body>
+</html>
+```
+
 #### フォームに値をセットする
