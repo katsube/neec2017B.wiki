@@ -40,8 +40,8 @@
     1. [フォーム操作](#フォーム操作)
         1. [フォームに入力されている値を取得する](#フォームに入力されている値を取得する)
         1. [フォームに値をセットする](#フォームに値をセットする)
-1. [ビルトインオブジェクト](ビルトインオブジェクト)
-    1. [数学](数学)
+1. [ビルトインオブジェクト](#ビルトインオブジェクト)
+    1. [数学](#数学)
         1. [乱数](#乱数) - Math.random()
         1. [数値の切り捨て・切り上げ・四捨五入](#数値の切り捨て切り上げ四捨五入) - Math.ceil(), Math.floor(), Math.round()
         1. [最大値と最小値](#最大値と最小値) - Math.max(), Math.min()
@@ -1078,3 +1078,50 @@ element.style.backgroundColor = "red";
 </body>
 </html>
 ```
+
+
+## ビルトインオブジェクト
+### 数学
+#### 乱数
+Math.random()
+#### 数値の切り捨て・切り上げ・四捨五入
+Math.ceil(), Math.floor(), Math.round()
+#### 最大値と最小値
+Math.max(), Math.min()
+
+### 型変換
+
+### 文字列
+#### 文字列を連結
+str.concat()
+#### 文字列のマッチング
+str.match()
+#### 文字列を置換
+str.replace()
+#### 文字列の切り出し
+str.substr()
+#### 文字列を分割
+str.split()
+
+### 配列
+#### 配列の長さ
+array.length
+#### 配列に追加
+array.push(), array.unshift()
+#### 配列から削除
+array.pop(), array.shift()
+#### 配列をソート
+array.sort()
+#### 配列を反転
+array.reverse()
+#### 配列を検索
+array.indexOf()
+#### 配列を文字列に結合
+array.join()
+#### 配列を順番に処理
+array.forEach()
+
+### 時間
+
+### エンコード・デコード
+
