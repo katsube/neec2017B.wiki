@@ -621,8 +621,34 @@ btn.addEventListener("click", function(e) {   //クリックされた
 </html>
 ```
 
-
 #### 属性を削除する
+[element.removeAttribute](https://developer.mozilla.org/ja/docs/Web/API/Element/removeAttribute)で属性の値を変更できる。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas" style="color:red;">こんにちは</div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画用divのオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {   //クリックされた
+      canvas.removeAttribute("style");
+    });
+  </script>
+</body>
+</html>
+```
 
 ### CSSを操作する
 
