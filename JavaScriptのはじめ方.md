@@ -85,6 +85,8 @@
 | 2016  | 2016年06月 | |
 | 2017  | 2017年06月 | |
 
+※[Wikipedia](https://ja.wikipedia.org/wiki/ECMAScript)より抜粋
+
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
 
