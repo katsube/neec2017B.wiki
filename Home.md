@@ -55,7 +55,7 @@
 |-| 10-30 | - | - | 休講 | 休講 |
 |1| 11-06 | [AM](/katsube/neec2017B/wiki/slide/20171106_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171106_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171016_asset.zip) | ゲーム開発におけるサーバ | HTML基礎1 |
 |2| 11-13 | [AM](/katsube/neec2017B/wiki/slide/20171113_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171113_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171113am.zip) | Linux基礎1 | HTML基礎2 |
-|3| 11-20 | AM](/katsube/neec2017B/wiki/slide/20171120_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171120_PM.pdf) | - | Linux基礎2, PHP入門1 | HTML基礎3 |
+|3| 11-20 | [AM](/katsube/neec2017B/wiki/slide/20171120_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171120_PM.pdf) | - | Linux基礎2, PHP入門1 | HTML基礎3 |
 |4| - | - | - | PHP入門1 | HTTP演習1 |
 |5| - | - | - | PHP入門2 | HTTP演習2 |
 |6| - | - | - | データベース基礎1 | PHP・MySQL連携1 |
