@@ -31,7 +31,10 @@
         1. [属性を変更する](#属性を変更する)
         1. [属性を削除する](#属性を削除する)
     1. [CSS](#css)
-        1. [CSSを操作する](#cssを操作する)
+        1. [CSSのclassを取得する](#cssのclassを取得する)
+        1. [CSSのclassを追加する](#cssのclassを追加する)
+        1. [CSSのclassを削除する](#cssのclassを追加する)
+        1. [CSSを直接指定する](#cssを直接指定する)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -651,5 +654,44 @@ btn.addEventListener("click", function(e) {   //クリックされた
 ```
 
 ### CSSを操作する
+#### CSSのclassを取得する
+前述の[属性を取得する](#属性を取得する)で取ってくる方法と、[element.classList](https://developer.mozilla.org/ja/docs/Web/API/Element/classList)を参照する方法がある。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box { width:100px; height:100px; border:1px solid gray; }
+    .red { color:red; }
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas" class="box red">こんにちは</div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画用divのオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {      //クリックされた
+      console.log( canvas.getAttribute("class") );
+      console.log( canvas.classList );
+    });
+  </script>
+</body>
+</html>
+```
+
+
+#### CSSのclassを追加する
+#### CSSのclassを削除する
+#### CSSを直接指定する
+
 
 
