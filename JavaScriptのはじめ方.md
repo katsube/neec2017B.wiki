@@ -1040,7 +1040,7 @@ element.style.backgroundColor = "red";
   </form>
 
   <script>
-    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var btn = document.querySelector("#btn");     //ボタンのオブジェクトを取得
     btn.addEventListener("click", function(e) {      //クリックされた
       // idを指定し簡単に設定できる
       document.querySelector("#name").value    = "しまねっこ"; 
