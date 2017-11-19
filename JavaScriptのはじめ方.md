@@ -826,7 +826,7 @@ element.style.backgroundColor = "red";
 ```
 
 #### CSSで設定されている値を取得する
-[Window.getComputedStyle()](https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle)を利用する。
+[window.getComputedStyle()](https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle)を利用する。
 ```html
 <!DOCTYPE html>
 <html>
