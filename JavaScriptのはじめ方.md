@@ -36,6 +36,7 @@
         1. [CSSのclassを削除する](#cssのclassを削除する)
         1. [CSSのclassが存在すれば削除、なければ追加する](#cssのclassが存在すれば削除なければ追加する)
         1. [CSSを直接指定する](#cssを直接指定する)
+        1. [CSSで設定されている値を取得する](#cssで設定されている値を取得する)
 
 ## JavaScriptの記述場所
 大きく3種類の記述方法があります。
@@ -824,4 +825,43 @@ styleにつづいてCSSのプロパティ名を指定し、代入すれば良い
 element.style.backgroundColor = "red";
 ```
 
+#### CSSで設定されている値を取得する
+[Window.getComputedStyle()](https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle)を利用する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box { width:100px; height:100px; border:1px solid gray; }
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas" class="box">こんにちは</div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画用divのオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {      //クリックされた
+      //全て取得
+      console.log(
+        window.getComputedStyle(canvas)
+      );
+
+      //プロパティを個別に取得
+      console.log(
+        window.getComputedStyle(canvas).getPropertyValue("width")
+      );
+    });
+  </script>
+</body>
+</html>
+```
 
