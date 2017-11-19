@@ -33,7 +33,8 @@
     1. [CSS](#css)
         1. [CSSのclassを取得する](#cssのclassを取得する)
         1. [CSSのclassを追加する](#cssのclassを追加する)
-        1. [CSSのclassを削除する](#cssのclassを追加する)
+        1. [CSSのclassを削除する](#cssのclassを削除する)
+        1. [CSSのclassが存在すれば削除、なければ追加する](#cssのclassが存在すれば削除、なければ追加する)
         1. [CSSを直接指定する](#cssを直接指定する)
 
 ## JavaScriptの記述場所
@@ -753,6 +754,9 @@ btn.addEventListener("click", function(e) {   //クリックされた
 </body>
 </html>
 ```
+
+#### CSSのclassが存在すれば削除、なければ追加する
+
 
 #### CSSを直接指定する
 
