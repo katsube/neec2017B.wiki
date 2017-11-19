@@ -789,6 +789,39 @@ btn.addEventListener("click", function(e) {   //クリックされた
 ```
 
 #### CSSを直接指定する
+[element.style](https://developer.mozilla.org/ja/docs/Web/API/HTMLElement/style)を利用する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box { width:100px; height:100px; border:1px solid gray; }
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas" class="box">こんにちは</div>
 
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画用divのオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {      //クリックされた
+      canvas.style.color = "red";
+    });
+  </script>
+</body>
+</html>
+```
+styleにつづいてCSSのプロパティ名を指定し、代入すれば良い。ただしJavaScriptの文法上`background-color`などハイフン(-)は変数名やメソッド名などに使用できないため、以下のようにハイフンを削除しキャメルケースにする。
+```javascript
+element.style.backgroundColor = "red";
+```
 
 
