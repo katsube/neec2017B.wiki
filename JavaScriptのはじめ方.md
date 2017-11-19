@@ -10,6 +10,8 @@
         1. [Application](#application)
     1. [FireFox](#firefox)
         1. [開発ツールの起動](#開発ツールの起動)
+1. [基本文法](#基本文法)
+    1. [変数と配列](#変数と配列)
 1. [イベント処理](#イベント処理)
     1. [読み込み完了](#読み込み完了) - load, beforeunload
     1. [クリック](#クリック) - click, dblclick
@@ -189,6 +191,73 @@ console.log(arr);
 ![開発ツール](https://github.com/katsube/neec2017B/wiki/image/js_ff_debug3.png)  
 
 各種機能についてはGoogleChromeと近しいためここでの説明は割愛する。
+
+## 基本文法
+### 変数と配列
+```javascript
+/*------------------------------*/
+/* 変数                          */
+/*------------------------------*/
+var integer = 123;
+var string  = "HelloWorld";
+
+/*------------------------------*/
+/* 配列                          */
+/*------------------------------*/
+// 通常の配列
+var arr1 = [1, 2, 3];
+arr1[0]  = 1;
+arr2[1]  = 2;
+arr3[2]  = 3;
+
+// 連想配列(ハッシュ)
+var arr2 = {
+      foo: 123 
+    , bar: "HelloWorld"
+};
+```
+
+### 選択構造
+```javascript
+/*------------------------------*/
+/* if                           */
+/*------------------------------*/
+if( foo === bar ){
+    // ...
+}
+else if( 0 < hoge && hoge < 100 ){
+    // ...
+}
+else{
+    // ...
+}
+// {} は内部の処理が1行のみの場合は省略可能。
+
+/*------------------------------*/
+/* switch                       */
+/*------------------------------*/
+switch(foo){
+    case 'apple':
+        //....
+        break;
+    case 'banana':
+        //....
+        break;
+    default:
+        break;
+}
+
+//フォールスルーも可能
+switch(foo){
+    case 'apple':
+    case 'banana':
+        //....
+        break;
+    default:
+        break;        
+}
+```
+
 
 
 ## イベント処理
