@@ -722,6 +722,38 @@ btn.addEventListener("click", function(e) {   //クリックされた
 ```
 
 #### CSSのclassを削除する
+[element.classList](https://developer.mozilla.org/ja/docs/Web/API/Element/classList)の`remove`メソッドを利用する。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hello!</title>
+  <style>
+    .box { width:100px; height:100px; border:1px solid gray; }
+    .red { color:red; }
+  </style>
+</head>
+<body>
+  <h1>Hello HTML</h1>
+  <div id="canvas" class="box red">こんにちは</div>
+
+  <form>
+    <button type="button" id="btn">押す</button>
+  </form>
+
+  <script>
+    var btn    = document.querySelector("#btn");     //ボタンのオブジェクトを取得
+    var canvas = document.querySelector("#canvas");  //描画用divのオブジェクトを取得
+
+    btn.addEventListener("click", function(e) {      //クリックされた
+      canvas.classList.remove("red");
+    });
+  </script>
+</body>
+</html>
+```
+
 #### CSSを直接指定する
 
 
