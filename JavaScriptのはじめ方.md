@@ -263,6 +263,10 @@ a = ( a > b)? "foo":bar;
 
 ```
 
+#### 優先順位
+![演算子の優先順位](/katsube/neec2017B/wiki/image/js_operator1.png)
+※[MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Expressions_and_Operators)より
+
 ### 変数と配列
 ```javascript
 /*------------------------------*/
