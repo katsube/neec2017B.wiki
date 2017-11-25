@@ -6,6 +6,7 @@
 1. [環境設定](#環境設定)
 1. [チュートリアル](#チュートリアル)
 1. [ドキュメント](#ドキュメント)
+1. [素材](#素材)
 1. [スライド・配布物](#スライド配布物)
 
 ## 授業概要
@@ -46,6 +47,12 @@
     * [php.net](http://php.net/manual/ja/)
 1. MySQL
     * [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/)
+
+## 素材
+1. [ジュエルセイバー](http://www.jewel-s.jp/download/)
+1. [ゆるドラシル](http://yurudora.com/tkool/)
+
+
 
 ## スライド・配布物
 |回| 日付  | スライド | 配布物 | 午前内容 | 午後内容 |
