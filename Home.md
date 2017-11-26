@@ -63,17 +63,16 @@
 |1| 11-06 | [AM](/katsube/neec2017B/wiki/slide/20171106_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171106_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171016_asset.zip) | ゲーム開発におけるサーバ | HTML基礎1 |
 |2| 11-13 | [AM](/katsube/neec2017B/wiki/slide/20171113_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171113_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171113am.zip) | Linux基礎1 | HTML基礎2 |
 |3| 11-20 | [AM](/katsube/neec2017B/wiki/slide/20171120_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171120_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171120am.zip) | Linux基礎2, PHP入門1 | HTML基礎3 |
-|4| 11-27 | [AM](/katsube/neec2017B/wiki/slide/20171127_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171127_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171127.zip) | PHP入門1,2 | HTTP演習1,2 |
-|5| - | - | - | PHP入門2 | HTTP演習2 |
-|6| - | - | - | データベース基礎1 | PHP・MySQL連携1 |
-|7| - | - | - | データベース基礎2 | PHP・MySQL連携2 |
-|8| - | - | - | データベース基礎3 | データモデリング |
-|9| - | - | - | クライアント・サーバ連携 | バージョン管理ツール |
-|10| - | - | - | チーム製作 | 定期試験 |
+|4| 11-27 | [AM](/katsube/neec2017B/wiki/slide/20171127_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171127_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171127.zip) | PHP入門2 | HTTP演習1,2 |
+|5| - | - | - | データベース基礎1 | PHP・MySQL連携1 |
+|6| - | - | - | データベース基礎2 | PHP・MySQL連携2 |
+|7| - | - | - | データベース基礎3 | データモデリング |
+|8| - | - | - | クライアント・サーバ連携 | バージョン管理ツール |
+|9| - | - | - | チーム製作 | 定期試験 |
+|10| - | - | - | チーム製作 | チーム製作 |
 |11| - | - | - | チーム製作 | チーム製作 |
 |12| - | - | - | チーム製作 | チーム製作 |
-|13| - | - | - | チーム製作 | チーム製作 |
-|14| - | - | - | 発表会準備 | 発表会 |
+|13| - | - | - | 発表会準備 | 発表会 |
 
 * 10/16〜10/30は休講
 * 日程や内容は調整中。
