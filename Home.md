@@ -64,7 +64,7 @@
 |2| 11-13 | [AM](/katsube/neec2017B/wiki/slide/20171113_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171113_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171113am.zip) | Linux基礎1 | HTML基礎2 |
 |3| 11-20 | [AM](/katsube/neec2017B/wiki/slide/20171120_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171120_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171120am.zip) | Linux基礎2, PHP入門1 | HTML基礎3 |
 |4| 11-27 | [AM](/katsube/neec2017B/wiki/slide/20171127_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171127_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171127.zip) | PHP入門2 | HTTP演習1,2 |
-|5| 12-04 | - | - | データベース基礎1 | PHP・MySQL連携1 |
+|5| 12-04 | [AM](/katsube/neec2017B/wiki/slide/20171204_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171204_PM.pdf) | - | データベース基礎1 | PHP・MySQL連携1 |
 |6| 12-11 | - | - | データベース基礎2 | PHP・MySQL連携2 |
 |7| 12-18 | - | - | ノベルゲー開発 | ノベルゲー提出 |
 |8| 01-15 | - | - | クライアント・サーバ連携 | バージョン管理ツール |
