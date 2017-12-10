@@ -65,13 +65,14 @@
 |3| 11-20 | [AM](/katsube/neec2017B/wiki/slide/20171120_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171120_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171120am.zip) | Linux基礎2, PHP入門1 | HTML基礎3 |
 |4| 11-27 | [AM](/katsube/neec2017B/wiki/slide/20171127_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171127_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171127.zip) | PHP入門2 | HTTP演習1,2 |
 |5| 12-04 | [AM](/katsube/neec2017B/wiki/slide/20171204_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171204_PM.pdf) | - | データベース基礎1 | PHP・MySQL連携1 |
-|6| 12-11 | - | - | データベース基礎2 | PHP・MySQL連携2 |
+|6| 12-11 | - | [AM](https://s3-ap-northeast-1.amazonaws.com/neec2017a/20171211am.zip) | データベース基礎2 | PHP・MySQL連携2 |
 |7| 12-18 | - | - | ノベルゲー開発 | ノベルゲー開発 |
 |8| 01-15 | - | - | クライアント・サーバ連携 | バージョン管理ツール |
 |9| 01-22 | - | - | チーム製作 | 定期試験 |
 |10| 01-29 | - | - | チーム製作 | チーム製作 |
 |11| 02-05 | - | - | チーム製作 | チーム製作 |
 |12| 02-14 | - | - | 発表会準備 | 発表会 |
+
 
 * 10/16〜10/30は休講
 * 日程や内容は調整中。
