@@ -49,9 +49,11 @@
     * [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/)
 
 ## 素材
-1. [ジュエルセイバー](http://www.jewel-s.jp/download/)
-1. [ゆるドラシル](http://yurudora.com/tkool/)
-
+* 画像
+    1. [ジュエルセイバー](http://www.jewel-s.jp/download/)
+    1. [ゆるドラシル](http://yurudora.com/tkool/)
+* ビッグデータ
+    1. [情報学研究データリポジトリ](http://www.nii.ac.jp/dsc/idr/index.html)
 
 
 ## スライド・配布物
