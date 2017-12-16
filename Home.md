@@ -72,7 +72,7 @@
 |4| 11-27 | [AM](/katsube/neec2017B/wiki/slide/20171127_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171127_PM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20171127.zip) | PHP入門2 | HTTP演習1,2 |
 |5| 12-04 | [AM](/katsube/neec2017B/wiki/slide/20171204_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171204_PM.pdf) | - | データベース基礎1 | PHP・MySQL連携1 |
 |6| 12-11 | [AM](/katsube/neec2017B/wiki/slide/20171211_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171211_PM.pdf)  | [AM](https://s3-ap-northeast-1.amazonaws.com/neec2017a/20171211am.zip) [PM](/katsube/neec2017B/wiki/dl/20171211pm.zip) | データベース基礎2 | HTML5応用 |
-|7| 12-18 | - | - | ノベルゲー開発 | ノベルゲー開発 |
+|7| 12-18 | [AM](/katsube/neec2017B/wiki/slide/20171218_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171218_PM.pdf) | - | ノベルゲー開発 | ノベルゲー開発 |
 |8| 01-15 | - | - | クライアント・サーバ連携 | バージョン管理ツール |
 |9| 01-22 | - | - | チーム製作 | 定期試験 |
 |10| 01-29 | - | - | チーム製作 | チーム製作 |
