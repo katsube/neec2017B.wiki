@@ -18,6 +18,7 @@
     1. [変更内容を確認したい](#変更内容を確認したい)
     1. [変更履歴を確認したい](#変更履歴を確認したい)
     1. [commit内容を変更したい](#commit内容を変更したい)
+    1. [作業ディレクトリを最新の状態にしたい](#作業ディレクトリを最新の状態にしたい)
 
 
 
@@ -358,4 +359,27 @@ $ git commit --amend
 
 ```
 $ git push -f
+```
+
+### 作業ディレクトリを最新の状態にしたい
+#### 更新がない場合
+```bash
+$ git pull
+Already up-to-date.
+```
+
+#### 更新がある場合
+```bash
+$ git pull
+remote: Counting objects: 3, done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From https://github.com/katsube/testneec
+   2ea1eb3..29e6bc9  master     -> origin/master
+Updating 2ea1eb3..29e6bc9
+Fast-forward
+ foo.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 foo.txt
 ```
