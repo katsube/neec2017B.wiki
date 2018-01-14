@@ -14,7 +14,7 @@
 ※割愛
 
 ### GitHub上にリポジトリを作成
-GitHubにログイン後、[トップページ](#https://github.com/)を訪れると画面右側に「New repository」という名前の緑色のボタンがあるのでクリック。  
+GitHubにログイン後、[トップページ](https://github.com/)を訪れると画面右側に「New repository」という名前の緑色のボタンがあるのでクリック。  
 ![GitHub1](image/github_newrepos1.png)  
 
 
