@@ -9,6 +9,17 @@
     1. [stageにファイルを追加する](#stageにファイルを追加する)
     1. [commitする](#commitする)
     1. [pushする](#pushする)
+1. [よく使うGitの機能](#よく使うgitの機能)
+    1. [stageの内容をリセットしたい](#stageの内容をリセットしたい)
+    1. [ファイルを削除したい](#ファイルを削除したい)
+    1. [ファイルを移動したい](#ファイルを移動したい)
+    1. [ファイル名を変更したい](#ファイル名を変更したい)
+    1. [変更を元に戻したい](#変更を元に戻したい)
+    1. [変更内容を確認したい](#変更内容を確認したい)
+    1. [変更履歴を確認したい](#変更履歴を確認したい)
+    1. [commit内容を変更したい](#commit内容を変更したい)
+
+
 
 ## 開発開始前に行う作業
 
@@ -213,3 +224,135 @@ To /home/neec/Desktop/novel.git
 
 これで作業は一連の流れは完了です。
 なお`commit`はリポジトリへ送信する前に複数回行い、まとえてpushしてもかまいません。通常リポジトリはサーバなどに置くことがほとんですが、オフライン環境で開発しオンラインになってからまとめて`push`するといったことが可能になります。
+
+
+## よく使うGitの機能
+
+### stageの内容をリセットしたい
+
+```bash
+$ git reset
+```
+
+
+### ファイルを削除したい
+
+```bash
+$ git rm foo.txt
+```
+
+### ファイルを移動したい
+
+```bash
+$ git mv foo.txt bar/
+```
+
+
+### ファイル名を変更したい
+
+```bash
+$ git mv foo.txt bar.txt
+```
+
+
+### 変更を元に戻したい
+
+最後にcommitした内容に戻すことができます。
+
+```bash
+$ git checkout foo.txt
+```
+
+特定のcommitまで戻したい場合は「ハッシュ値」を指定します。ハッシュ値は`git log`で調べることができます。[変更履歴を確認したい](#変更履歴を確認したい)の項目を確認してください。
+
+```bash
+$ git checkout 6f7f3bdc8cd5dbb42f7f1decb7cd5034f7a5522c
+```
+
+
+
+### 変更内容を確認したい
+
+最後にcommitした内容と比較することができます。  
+　行頭に`+`がある行は追加  
+　行頭に`-`がある行は削除  
+を意味します。
+
+```bash
+$ echo 'My Name is M.Katsube' >> foo.txt
+
+$ git diff foo.txt
+diff --git a/foo.txt b/foo.txt
+index 9f4d96d..bd56b66 100644
+--- a/foo.txt
++++ b/foo.txt
+@@ -1 +1,2 @@
+ Hello Git
++My Name is M.Katsube
+```
+
+### 変更履歴を確認したい
+
+```bash
+$ git log
+commit 6f7f3bdc8cd5dbb42f7f1decb7cd5034f7a5522c
+Author: Makito Katsube <katsubemakito@gmail.com>
+Date:   Sun Jan 14 17:34:16 2018 +0900
+
+    add foo.txt
+```
+
+更新された内容(差分)も表示したい場合。
+
+```bash
+$ git log -p 6f7f3bdc8cd5dbb42f7f1decb7cd5034f7a5522c
+commit 6f7f3bdc8cd5dbb42f7f1decb7cd5034f7a5522c
+Author: Makito Katsube <katsubemakito@gmail.com>
+Date:   Sun Jan 14 17:34:16 2018 +0900
+
+    add foo.txt
+
+diff --git a/foo.txt b/foo.txt
+new file mode 100644
+index 0000000..9f4d96d
+--- /dev/null
++++ b/foo.txt
+@@ -0,0 +1 @@
++Hello Git
+```
+
+
+`git log`だけだと開発が進むに連れすごい量のログが流れていくので制御する必要があります。ハイフン('-')に続けて数字を指定するとその件数だけ表示してくれます。
+
+```bash
+git log -2
+```
+
+その他にも次のような条件を使用することで、絞込を行うことができます。
+
+| オプション |              説明                     |
+| -------- | ------------------------------------- |
+| --since, --after | 指定した日付/時刻以降のCommitDateのコミットのみに制限する |
+| --until, --before | 指定した日付/時刻以前のCommitDateのコミットのみに制限する |
+| --author | エントリが指定した文字列にマッチするコミットのみを表示する |
+| --committer | エントリが指定した文字列にマッチするコミットのみを表示する |
+
+※[公式サイト](https://git-scm.com/book/ja/v1/Git-%E3%81%AE%E5%9F%BA%E6%9C%AC-%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E5%B1%A5%E6%AD%B4%E3%81%AE%E9%96%B2%E8%A6%A7)より引用
+
+
+### commit内容を変更したい
+
+原則commitした内容を変更することは好ましくありません。修正した内容を再度commitしてください。
+
+直前のcommitのコメント内容を変更する場合は以下のように打ちます。`git push -f`は
+
+```bash
+$ git commit --amend
+（エディターが起動するので編集する）
+```
+
+すでにpush済みの場合は以下のように再度pushします。`-f`は強制的に反映させるという意味です。ここからもイレギュラーな行動であることがわかると思います。
+
+```
+$ git push -f
+```
