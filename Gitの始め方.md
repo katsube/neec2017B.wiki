@@ -33,10 +33,11 @@ $ git config --global user.name 'Makito Katsube'
 $ git config --global user.email 'katsubemakito@gmail.com'
 ```
 
-また同時に以下のコマンドも打ちます（詳細はここでは割愛します）
+また同時に以下の2つのコマンドも打ちます（詳細はここでは割愛します）
 
 ```
 $ git config --global push.default current
+$ git config --global color.ui auto
 ```
 
 成功しても特に何か表示がされるわけではありませんが、ホームディレクトリに `.gitconfig`というファイルが新たに作成されています。試しに覗いてみましょう。先ほど入力した内容が記録されていたでしょうか？
@@ -51,6 +52,8 @@ $ cat ~/.gitconfig
 	email = katsubemakito@gmail.com
 [push]
 	default = current
+[color]
+	ui = auto
 ```
 
 
