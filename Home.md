@@ -39,6 +39,9 @@
 1. [[CSSのはじめ方]]
 1. [[JavaScriptのはじめ方]]
 
+### VCS
+1. [[Gitの始め方]] 
+
 ## ドキュメント
 1. HTML
     * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html)
