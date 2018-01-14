@@ -344,7 +344,7 @@ git log -2
 
 原則commitした内容を変更することは好ましくありません。修正した内容を再度commitしてください。
 
-直前のcommitのコメント内容を変更する場合は以下のように打ちます。`git push -f`は
+直前のcommitのコメント内容を変更する場合は以下のように打ちます。
 
 ```bash
 $ git commit --amend
