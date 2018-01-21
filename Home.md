@@ -78,7 +78,7 @@
 |6| 12-11 | [AM](/katsube/neec2017B/wiki/slide/20171211_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171211_PM.pdf)  | [AM](https://s3-ap-northeast-1.amazonaws.com/neec2017a/20171211am.zip) [PM](/katsube/neec2017B/wiki/dl/20171211pm.zip) | データベース基礎2 | HTML5応用 |
 |7| 12-18 | [AM](/katsube/neec2017B/wiki/slide/20171218_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20171218_PM.pdf) | - | ノベルゲー開発 | ノベルゲー開発 |
 |8| 01-15 | [AM](/katsube/neec2017B/wiki/slide/20180115_AM.pdf) | [DL](/katsube/neec2017B/wiki/dl/20180115am.zip) | クライアント・サーバ連携 | バージョン管理ツール |
-|9| 01-22 | - | - | チーム製作 | 定期試験 |
+|9| 01-22 | [AM](/katsube/neec2017B/wiki/slide/20180122_AM.pdf) [PM](/katsube/neec2017B/wiki/slide/20180122_PM.pdf) | - | チーム製作 | 定期試験 |
 |10| 01-29 | - | - | チーム製作 | チーム製作 |
 |11| 02-05 | - | - | チーム製作 | チーム製作 |
 |12| 02-14 | - | - | 発表会準備 | 発表会 |
